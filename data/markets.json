@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T18:43:53+00:00",
+  "updated": "2026-12-07T03:22:57+00:00",
   "quotes": [
     {
       "symbol": "^GSPC",
@@ -145,17 +145,14 @@
       "symbol": "^TWII",
       "name": "台灣加權",
       "group": "指數",
-      "price": 40963.46,
-      "prevClose": 42043.0898,
-      "change": -1079.6298,
-      "changePct": -2.568,
-      "monthPct": -4.623,
+      "price": 39595.64,
+      "prevClose": 40963.4609,
+      "change": -1367.8209,
+      "changePct": -3.339,
+      "monthPct": -4.959,
       "currency": "TWD",
-      "marketTime": 1796362395,
+      "marketTime": 1796612575,
       "history": [
-        42948.9102,
-        41574.7188,
-        39701.6406,
         41661.6992,
         42711.9219,
         44257.1484,
@@ -175,7 +172,8 @@
         41540.0391,
         41252.0117,
         42043.0898,
-        40963.4609
+        40963.4609,
+        39595.6406
       ]
     },
     {
@@ -219,13 +217,13 @@
       "symbol": "GC=F",
       "name": "黃金期貨",
       "group": "黃金",
-      "price": 3783.3,
-      "prevClose": 3770.8999,
-      "change": 12.4001,
-      "changePct": 0.329,
-      "monthPct": -7.156,
+      "price": 3794.8,
+      "prevClose": 3783.3,
+      "change": 11.5,
+      "changePct": 0.304,
+      "monthPct": -6.874,
       "currency": "USD",
-      "marketTime": 1796421598,
+      "marketTime": 1796613174,
       "history": [
         4074.8999,
         4114.5,
@@ -246,20 +244,21 @@
         3627.7,
         3679.5,
         3770.8999,
-        3783.3
+        3783.3,
+        3794.8
       ]
     },
     {
       "symbol": "SI=F",
       "name": "白銀期貨",
       "group": "黃金",
-      "price": 46.123,
-      "prevClose": 45.926,
-      "change": 0.197,
-      "changePct": 0.429,
-      "monthPct": -10.965,
+      "price": 46.08,
+      "prevClose": 45.683,
+      "change": 0.397,
+      "changePct": 0.869,
+      "monthPct": -11.048,
       "currency": "USD",
-      "marketTime": 1796421598,
+      "marketTime": 1796613174,
       "history": [
         51.803,
         52.564,
@@ -280,7 +279,8 @@
         42.798,
         44.237,
         45.926,
-        46.123
+        45.683,
+        46.08
       ]
     },
     {
@@ -602,17 +602,14 @@
       "symbol": "TWD=X",
       "name": "美元/台幣",
       "group": "匯率",
-      "price": 33.039,
+      "price": 32.973,
       "prevClose": 32.918,
-      "change": 0.121,
-      "changePct": 0.368,
-      "monthPct": 0.935,
+      "change": 0.055,
+      "changePct": 0.167,
+      "monthPct": 0.649,
       "currency": "TWD",
-      "marketTime": 1796579738,
+      "marketTime": 1796613776,
       "history": [
-        32.733,
-        32.8212,
-        33.1093,
         32.7603,
         32.7886,
         32.9538,
@@ -633,24 +630,21 @@
         32.901,
         32.9627,
         32.918,
-        33.039
+        32.973
       ]
     },
     {
       "symbol": "JPYTWD=X",
       "name": "日圓/台幣",
       "group": "匯率",
-      "price": 0.2034,
-      "prevClose": 0.2052,
-      "change": -0.0018,
-      "changePct": -0.866,
-      "monthPct": -1.515,
+      "price": 0.2027,
+      "prevClose": 0.2046,
+      "change": -0.0019,
+      "changePct": -0.907,
+      "monthPct": -1.957,
       "currency": "TWD",
-      "marketTime": 1796423290,
+      "marketTime": 1796613491,
       "history": [
-        0.2065,
-        0.2073,
-        0.2103,
         0.2067,
         0.2075,
         0.2076,
@@ -670,7 +664,8 @@
         0.2059,
         0.2047,
         0.2052,
-        0.2046
+        0.2046,
+        0.2027
       ]
     },
     {
@@ -681,13 +676,10 @@
       "prevClose": 0.025,
       "change": 0.0001,
       "changePct": 0.416,
-      "monthPct": 3.038,
+      "monthPct": 4.47,
       "currency": "TWD",
-      "marketTime": 1796580792,
+      "marketTime": 1796613491,
       "history": [
-        0.0244,
-        0.0245,
-        0.0244,
         0.024,
         0.0245,
         0.0246,
