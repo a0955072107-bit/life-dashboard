@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T09:37:51+00:00",
+  "updated": "2026-12-14T01:55:40+00:00",
   "quotes": [
     {
       "symbol": "^GSPC",
@@ -145,17 +145,14 @@
       "symbol": "^TWII",
       "name": "台灣加權",
       "group": "指數",
-      "price": 36814.39,
-      "prevClose": 38880.1211,
-      "change": -2065.7311,
-      "changePct": -5.313,
-      "monthPct": -16.817,
+      "price": 37549.65,
+      "prevClose": 36814.3906,
+      "change": 735.2594,
+      "changePct": 1.997,
+      "monthPct": -8.505,
       "currency": "TWD",
-      "marketTime": 1796967204,
+      "marketTime": 1797212135,
       "history": [
-        44257.1484,
-        43091.8711,
-        43675.1211,
         41040.0781,
         40092.1094,
         40194.9102,
@@ -175,7 +172,8 @@
         38976.8086,
         38633.2891,
         38880.1211,
-        36814.3906
+        36814.3906,
+        37549.6484
       ]
     },
     {
@@ -219,13 +217,13 @@
       "symbol": "GC=F",
       "name": "黃金期貨",
       "group": "黃金",
-      "price": 3743.7,
-      "prevClose": 3745.8,
-      "change": -2.1,
-      "changePct": -0.056,
-      "monthPct": -3.669,
+      "price": 3743.0,
+      "prevClose": 3743.7,
+      "change": -0.7,
+      "changePct": -0.019,
+      "monthPct": -3.687,
       "currency": "USD",
-      "marketTime": 1797026395,
+      "marketTime": 1797212736,
       "history": [
         3886.3,
         3853.0,
@@ -246,20 +244,21 @@
         3797.1001,
         3801.8,
         3745.8,
-        3743.7
+        3743.7,
+        3743.0
       ]
     },
     {
       "symbol": "SI=F",
       "name": "白銀期貨",
       "group": "黃金",
-      "price": 43.682,
-      "prevClose": 43.903,
-      "change": -0.221,
-      "changePct": -0.503,
-      "monthPct": -10.909,
+      "price": 43.705,
+      "prevClose": 43.292,
+      "change": 0.413,
+      "changePct": 0.954,
+      "monthPct": -10.863,
       "currency": "USD",
-      "marketTime": 1797026399,
+      "marketTime": 1797212737,
       "history": [
         49.031,
         46.785,
@@ -280,7 +279,8 @@
         44.924,
         45.467,
         43.903,
-        43.682
+        43.292,
+        43.705
       ]
     },
     {
@@ -602,17 +602,14 @@
       "symbol": "TWD=X",
       "name": "美元/台幣",
       "group": "匯率",
-      "price": 33.043,
-      "prevClose": 32.999,
-      "change": 0.044,
-      "changePct": 0.133,
-      "monthPct": 0.271,
+      "price": 33.05,
+      "prevClose": 33.0366,
+      "change": 0.0134,
+      "changePct": 0.041,
+      "monthPct": 0.528,
       "currency": "TWD",
-      "marketTime": 1797027685,
+      "marketTime": 1797213331,
       "history": [
-        32.9538,
-        32.8619,
-        32.939,
         32.8764,
         32.9629,
         32.9108,
@@ -632,7 +629,8 @@
         32.9648,
         32.9607,
         32.999,
-        33.0366
+        33.0366,
+        33.05
       ]
     },
     {
@@ -640,16 +638,13 @@
       "name": "日圓/台幣",
       "group": "匯率",
       "price": 0.2026,
-      "prevClose": 0.2048,
-      "change": -0.0022,
-      "changePct": -1.097,
-      "monthPct": -2.422,
+      "prevClose": 0.2044,
+      "change": -0.0018,
+      "changePct": -0.888,
+      "monthPct": -1.571,
       "currency": "TWD",
-      "marketTime": 1797027945,
+      "marketTime": 1797213041,
       "history": [
-        0.2076,
-        0.2058,
-        0.206,
         0.2058,
         0.2066,
         0.2063,
@@ -669,24 +664,22 @@
         0.2056,
         0.2051,
         0.2048,
-        0.2044
+        0.2044,
+        0.2026
       ]
     },
     {
       "symbol": "KRWTWD=X",
       "name": "韓元/台幣",
       "group": "匯率",
-      "price": 0.025,
-      "prevClose": 0.025,
-      "change": -0.0,
-      "changePct": -0.136,
-      "monthPct": 1.833,
+      "price": 0.0251,
+      "prevClose": 0.0249,
+      "change": 0.0002,
+      "changePct": 0.823,
+      "monthPct": 2.062,
       "currency": "TWD",
-      "marketTime": 1797029446,
+      "marketTime": 1797213041,
       "history": [
-        0.0246,
-        0.0246,
-        0.0247,
         0.0246,
         0.0247,
         0.0247,
@@ -706,7 +699,8 @@
         0.0251,
         0.025,
         0.025,
-        0.0249
+        0.0249,
+        0.0251
       ]
     }
   ],
