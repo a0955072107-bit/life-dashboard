@@ -1,20 +1,767 @@
 {
-  "updated": "2026-12-23T17:17:55+00:00",
+  "updated": "2026-12-24T02:30:22+00:00",
   "brief": [],
   "briefs": {
     "國際": [],
     "財經": []
   },
-  "ai_status": "error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiK3AgWsBKsraKhhSymdT, path: /v1/messages, type: invalid_request_error)",
+  "ai_status": "error: BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiKmJ9JmHBqvEtWEHAWFF, path: /v1/messages, type: invalid_request_error)",
   "items": [
     {
-      "title": "Software engineers are having an identity crisis: ‘No one here is writing code anymore’",
-      "link": "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories",
+      "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+      "link": "https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html",
+      "source": "CNBC",
+      "category": "財經",
+      "lang": "en",
+      "published": "2026-12-24T02:20:30+00:00",
+      "summary": "SK Hynix will invest $10 billion through a managed fund in 2027 to pursue AI and semiconductor opportunities beyond its core chip business."
+    },
+    {
+      "title": "Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows",
+      "link": "https://www.cnbc.com/2026/12/24/japan-to-keep-annual-government-bond-sales-steady-at-1-trillion-in-next-fiscal-year-document-shows.html",
+      "source": "CNBC",
+      "category": "財經",
+      "lang": "en",
+      "published": "2026-12-24T02:18:09+00:00",
+      "summary": "Japan's finance ministry plans to sell $1.04 trillion in government bonds in the fiscal year starting next April."
+    },
+    {
+      "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+      "link": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-24T02:10:17+00:00",
+      "summary": "Elon Musk&#039;s company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service."
+    },
+    {
+      "title": "川普傾向否決晶片管制法案！彭博揭他恐怕擋不住| 全球財經| 全球 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sakMxTWxwMWJ4clZsSXhKa0dRWnotWmZMWUpfNGNNSEY0UHlvUTBvdGIyMkMtZEM3Q1pIdmVJWHFXdnVhdGZaOXZSVHYtVnl5?oc=5",
+      "source": "Google 新聞・財經",
+      "category": "財經",
+      "lang": "zh",
+      "published": "2026-12-24T01:48:05+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sakMxTWxwMWJ4clZsSXhKa0dRWnotWmZMWUpfNGNNSEY0UHlvUTBvdGIyMkMtZEM3Q1pIdmVJWHFXdnVhdGZaOXZSVHYtVnl5?oc=5\" target=\"_blank\">川普傾向否決晶片管制法案！彭博揭他恐怕擋不住| 全球財經| 全球</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UDN</font></li><li><a href=\"https://news."
+    },
+    {
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-24T01:46:12+00:00",
+      "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south."
+    },
+    {
+      "title": "台積電重返2100元送聖誕禮物！昨進場今現賺4.5萬元 分析師看多 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxPOFJfVWszQldmUFJvdGRCdHB6QnUtZnlLTWdOaDROendseVRkODJvVDlyLXR1RXFGbUJhZ2l6UFN5U2l2dS02cFpyTDd0RXVlWjA2enBHXzZsSEswUXNLWjhNN1JfdkN2MjZvUkdEZExQVUF3WHMtTXRXQ0xPUWhOSzZRTkRkWkJZRHR1Sm9UWmpaV2kzczNPcUwwVUhyYVltTTA0UmxlTURBLXJPWFFBeXg3YlI0aHpFbW9RYlhJNllpZFdrVjZiTjVZVXhuaDFWU3MzME4wMzNyU3BXeW5yckdyRXZNQTVPZl93eUY3eDhjdW44M1E3TG5NUXZXY1dxVDdLRnFuVE53QmNEZ19fbzQxX2x6ZGpiOVRTZXJEQXlkR3JiOUwyaGRJS3UwQkkzcGNOQ1pabjlWLTNYLTVrWTFhb2pYSDZfVGp1SHFaZjYycEtsN1lUcHhIU1dLQXo4MXlLNWFQY1V6R1ZjZ1EwZFo0UGZGV19yR0Ytdm9IRm1vSjZqNngyQ3BZQVlTc2lM?oc=5",
+      "source": "Google 新聞・財經",
+      "category": "財經",
+      "lang": "zh",
+      "published": "2026-12-24T01:30:00+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMikANBVV95cUxPOFJfVWszQldmUFJvdGRCdHB6QnUtZnlLTWdOaDROendseVRkODJvVDlyLXR1RXFGbUJhZ2l6UFN5U2l2dS02cFpyTDd0RXVlWjA2enBHXzZsSEswUXNLWjhNN1JfdkN2MjZvUkdEZExQVUF3WHMtTXRXQ0xPUWhOSzZRTkRkWkJZRHR1Sm9UWmpaV2kzczNPcUwwVUhyYVltTTA0UmxlTURBLXJPWFFBeXg3Yl"
+    },
+    {
+      "title": "長輩退休不出門！待在家「狂做1事」凌晨才睡　她嘆：真的會發瘋 - ETtoday新聞雲",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oTTBPc1I5MUFjeXllZUlzd1NfZXpnallINVdnbWJEZGh0ZVBzWnU4b1BnaXd2Mm1tRl93Y1kyQXFrY2ZfNFBLeWpjTEF2QU9GQVpDVHU4RndlQ211UEHSAUtBVV95cUxNM0ItaFJCX3NZRGVrSk1yd0taVFFORW5CRi1HbDlDZUFQMlNBeVZYRUtuMU9FY2owaXN3WHpwTFNxN2hSZ29jLUFMdWs?oc=5",
+      "source": "Google 新聞・國際",
+      "category": "國際",
+      "lang": "zh",
+      "published": "2026-12-24T01:17:00+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oTTBPc1I5MUFjeXllZUlzd1NfZXpnallINVdnbWJEZGh0ZVBzWnU4b1BnaXd2Mm1tRl93Y1kyQXFrY2ZfNFBLeWpjTEF2QU9GQVpDVHU4RndlQ211UEHSAUtBVV95cUxNM0ItaFJCX3NZRGVrSk1yd0taVFFORW5CRi1HbDlDZUFQMlNBeVZYRUtuMU9FY2owaXN3WHpwTFNxN2hSZ29jLUFMdWs?oc=5\" targ"
+    },
+    {
+      "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+      "link": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-24T01:12:41+00:00",
+      "summary": "Campaigners welcome stay order, describing the administration&#039;s bid to expel Somali refugees as a &#039;baseless attack&#039;."
+    },
+    {
+      "title": "Stocks making the biggest moves midday: Hub Group, Disney, Anthropic, FTAI Aviation & more",
+      "link": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html",
+      "source": "CNBC",
+      "category": "財經",
+      "lang": "en",
+      "published": "2026-12-24T01:01:02+00:00",
+      "summary": "Follow along as CNBC highlights the biggest moves of the day."
+    },
+    {
+      "title": "林采緹情路坎坷曾遭男友劈腿10多次！奉子成婚不到2年離婚 現任男友陪創業還見家長 - Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxNaDVHQ0FoLTlrc3B0TEJONHp5VmpPRWNic1pIazIyZGRBYmxhNy0ydElEaEJZcUtOMnpxN3VoNkstd21ubkZJdTA1MzRwMk9pQlk4Q2VsZFh4SlJTTm1oOFdqUi0ybV9Sc2JoZnluQ1ptbmpCMFpDM21wS051VnFTME1CNHJRdGdCMW5EN3c2RjRPM3FjcnhnejVmc1Rma0cwdmRaalJkR2RXZjgwSm54ZzFOdkRMSV9sY2dWWDVUaHR6X0J4MjFDVXJGdndXbFpUaHdzSWdYc0cwVHd5UFJHRFd0Z05VQjVQdWllYW9KbjBoUm14N0FKcHVjeGFvc3g3MVZoN0NuNUl1bW9MYmduNjlJUjFCMjRVM18xMkplSUtPU18yVVoyc19xUF9oWDhKdndBT0NDSVQ0cm1BSHdjQjloQVVDX1NEV0w4QmhQaklCcUpiZldHNFBDRDNTY1M0b2FVb1Z0cVJyN3FYQkR4cklQdVRCckwwYWN0dklnMUw5REUxdDk5VGs1M1FJaW9rUWxEN2ZjNUEwSXNjOXFXcXYyeERySTR3eE1KdERvMzMxZlpRLWZucHo2R21TbGY3a1ozR2VmQTctUUNIQi15dS1ad0hheVVQUVIxZVVEUGVyWXE3WllfdlV0OW5GZFR2ampDYVd1V2pRbXZWeFE?oc=5",
+      "source": "Google 新聞・國際",
+      "category": "國際",
+      "lang": "zh",
+      "published": "2026-12-24T00:54:23+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_gNBVV95cUxNaDVHQ0FoLTlrc3B0TEJONHp5VmpPRWNic1pIazIyZGRBYmxhNy0ydElEaEJZcUtOMnpxN3VoNkstd21ubkZJdTA1MzRwMk9pQlk4Q2VsZFh4SlJTTm1oOFdqUi0ybV9Sc2JoZnluQ1ptbmpCMFpDM21wS051VnFTME1CNHJRdGdCMW5EN3c2RjRPM3FjcnhnejVmc1Rma0cwdmRaalJkR2RXZjgwSm54ZzFOdkRMSV9sY2"
+    },
+    {
+      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "category": "財經",
       "lang": "en",
-      "published": "2026-12-23T17:12:00+00:00",
-      "summary": "Some software engineers dread babysitting AI agents all day. Others like the challenge of delving deeper into product design."
+      "published": "2026-12-24T00:45:00+00:00",
+      "summary": "“Her employer does not offer any retirement plan.”"
+    },
+    {
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "財經",
+      "lang": "en",
+      "published": "2026-12-24T00:45:00+00:00",
+      "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”"
+    },
+    {
+      "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+      "link": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+      "source": "CNBC",
+      "category": "財經",
+      "lang": "en",
+      "published": "2026-12-24T00:40:47+00:00",
+      "summary": "Bitmine is down about 51% this year, while ether is down 48%."
+    },
+    {
+      "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-24T00:40:39+00:00",
+      "summary": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general."
+    },
+    {
+      "title": "US and China agree to extend trade truce by six months",
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-24T00:39:29+00:00",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+    },
+    {
+      "title": "US and China agree to extend trade truce by six months",
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "財經",
+      "lang": "en",
+      "published": "2026-12-24T00:39:29+00:00",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+    },
+    {
+      "title": "反制美晶片管制新法！傳中國擬祭「稀土全面禁運」 鎖定外國製晶片設備 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPdHIzalJQeGdQLWxHOW9LSHZodjRFZ1V2eXc2NWRBRDhLaXdTVnZzdE9QRjdKRnpwNU9tQzh4LTFKaDlmN3RhQnUzYjd4Q0xYaUgteWxmN1RmTkRlSjFqa1lHYXptVW5kY2JtbTdMb255ZElqMnNxRlJiOTlJZHg1YUNNY1BlOGZ5SVdTZ3ZLWjh5STFKcS1DSUpDRVZuTTl6UV9lWWpfWk4xeklnSW5SU1Fuc2Q3TzlpdVRRMnh6aDZhRm9wOVJvU2pGMzQ1eGJjMnpYYU4wMTdXYnljYndSbW10TkVWaGwtOFpycmMyMk1UNFlaUTA3WFJhYjhDLW1UWEEwRGIxX2p3NHJRZ0kyRHlXQ0QxVGItbEM2cDBCcEJxV1RKSElOeWtuZTl5c0tsUkM2WkR1OWR0NDMyTHk4a0tMYWtaQ3RzeVZmSWRvLXFUbVdtOGlKa2ZaWjNnQm9vWUd3WWx1REVlTHVwWjRlQmRkT0FzM2ZQaHkxdzZpVktISGNLeW9jUDU5WElycWV1dWx1R2tyeVgxalltbjlvamZoblFDZmtrck5oQnpGY2JRaXhQanl0aGpyZw?oc=5",
+      "source": "Google 新聞・財經",
+      "category": "財經",
+      "lang": "zh",
+      "published": "2026-12-24T00:34:32+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiuwNBVV95cUxPdHIzalJQeGdQLWxHOW9LSHZodjRFZ1V2eXc2NWRBRDhLaXdTVnZzdE9QRjdKRnpwNU9tQzh4LTFKaDlmN3RhQnUzYjd4Q0xYaUgteWxmN1RmTkRlSjFqa1lHYXptVW5kY2JtbTdMb255ZElqMnNxRlJiOTlJZHg1YUNNY1BlOGZ5SVdTZ3ZLWjh5STFKcS1DSUpDRVZuTTl6UV9lWWpfWk4xeklnSW5SU1Fuc2"
+    },
+    {
+      "title": "中國官員「臥底」當外賣騎手：親身體驗能否揭開平台勞工困境？ - Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQbnI2T1pHaXRqdk9kVjNnNWdPekJJTm1rcEU3MHQ2d1psY2hQWHg1TVlybFdReTl5RXFBYjVFN0lDSl9LZnA1X2V2OWI2N3ZnazZ2X2dZNkNfYWZZSlREOFBLRU1iY0N4bkdlUi1IZDF0QXRnSVgxRHlmemtWcXY2RUI5YUR5aElkSW5OQ1h3Y3lHalZZTzZUb1o5anltZThhM2NVWkt1T3kzNnNwMFpqSm9pdVluajhRSEZzX2Z1VmljOWpsLVZJWVlfcUFkOHBUQ1RzdHJEZUl1UXd6UE1lUDJPS2FSRjRwb1NneWY0dkQtdmNQOFpUUUd6cG10UEFKTTdjLVR1M3VoaFlYRzczMi13cElQOVZWaUhnZlg4aVQ1UGxHZjMxSFhlNXduTjJMaFdBVjZacnltNTNIazUzUkMwSVB5TUVWc3dBV1gyVmtOQThONlQ2UmRxc19lMHAtOHktMm5aOTNiaEJCSFJ6ZWtYMGxMNk5SVi1qdjZDZ1ZsUDg?oc=5",
+      "source": "Google 新聞・國際",
+      "category": "國際",
+      "lang": "zh",
+      "published": "2026-12-24T00:32:44+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMigwNBVV95cUxQbnI2T1pHaXRqdk9kVjNnNWdPekJJTm1rcEU3MHQ2d1psY2hQWHg1TVlybFdReTl5RXFBYjVFN0lDSl9LZnA1X2V2OWI2N3ZnazZ2X2dZNkNfYWZZSlREOFBLRU1iY0N4bkdlUi1IZDF0QXRnSVgxRHlmemtWcXY2RUI5YUR5aElkSW5OQ1h3Y3lHalZZTzZUb1o5anltZThhM2NVWkt1T3kzNnNwMFpqSm9pdV"
+    },
+    {
+      "title": "US and China extend trade truce by 6 months, Trump administration says",
+      "link": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-24T00:30:20+00:00",
+      "summary": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027."
+    },
+    {
+      "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+      "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+      "source": "CNBC",
+      "category": "財經",
+      "lang": "en",
+      "published": "2026-12-24T00:27:47+00:00",
+      "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million."
+    },
+    {
+      "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
+      "link": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+      "source": "CNBC",
+      "category": "財經",
+      "lang": "en",
+      "published": "2026-12-24T00:23:53+00:00",
+      "summary": "Investors were encouraged by the extended truce, which is a small thaw in increasingly chilly conditions in the U.S.-China chip trade."
+    },
+    {
+      "title": "回顧2026年七大科學發現：從人類探索月球到微觀世界的新突破",
+      "link": "https://www.bbc.com/zhongwen/articles/cw333v6x5nygo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 中文",
+      "category": "國際",
+      "lang": "zh",
+      "published": "2026-12-24T00:20:14+00:00",
+      "summary": "從微小粒子到遠古沉船，今年的科學探索帶來了不少令人振奮的新發現。"
+    },
+    {
+      "title": "美國「史上最強」AI晶片出口管制法案在東南亞的三個「不可能」",
+      "link": "https://www.bbc.com/zhongwen/articles/c6799npy208ro/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 中文",
+      "category": "國際",
+      "lang": "zh",
+      "published": "2026-12-24T00:19:24+00:00",
+      "summary": "專家警告，現有的漏洞和海關執法面臨的挑戰，將削弱美國限制向中國銷售晶片的努力。"
+    },
+    {
+      "title": "中國官員「臥底」當外賣騎手：親身體驗能否揭開平台勞工困境？",
+      "link": "https://www.bbc.com/zhongwen/articles/cq5yy36x4gr0o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC 中文",
+      "category": "國際",
+      "lang": "zh",
+      "published": "2026-12-24T00:19:18+00:00",
+      "summary": "中國多地政府官員換上外賣平台制服，親自接單、送餐，當起「臥底」騎手，試圖了解這個由演算法主導的龐大勞動市場。"
+    },
+    {
+      "title": "聖誕停火前夕！烏發動大規模無人機攻勢 俄大舉空襲報復釀至少19死 - Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxPR2FDWUVWRDRGczdRQWF6MVRscHNlc3VCLXJhdDZTb2tEbUxIdkpyVDdwVDBCLVF3SXVEbGNBMENoZnpsU2tVYWR1czJ4N2hzS3Qxb19WYWxlRzNDdElUdTBZbXhLa3hld21vMzZyeE1YZWF1eVczOVp5ek1BZGlPOXFQYVpjRDM2YU55Z3VUXzQ2d0NBU3Y2d3JSRXhPY19UdEh6QUFwSHBUNndncVl3TmNpNVV2T0N3cUdqWGhYYU5ndzExR3gyRktJTjlPVUVxWHZBZjV3Q3MtbHhwcER0S0t6Z0dCNi13Y2k2bnEzNzVSWnpZSXMtY1NhS1FCbmgyVU5tNXl1X05BWHdaZk9lckR6MFJvREVlOFphRmI3Y0wteE8wRjBCTWh5Q2M4VFU5dmhuY0FfR3FjY0I4VU9yS3NxZFBXN2IxMjljX3F0Z2xFSldISFpVWlVtMEdpY2k1aUVzalZRMjhMbmh6ZUpnRkhWUmQ4Nlp1MkY0SjZFeVRyZ1ZiSVJJc3M5U3oycldvYzBPTkZXY1BTOVlZRnJkZV9YWGhhREtt?oc=5",
+      "source": "Google 新聞・國際",
+      "category": "國際",
+      "lang": "zh",
+      "published": "2026-12-24T00:18:09+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiqANBVV95cUxPR2FDWUVWRDRGczdRQWF6MVRscHNlc3VCLXJhdDZTb2tEbUxIdkpyVDdwVDBCLVF3SXVEbGNBMENoZnpsU2tVYWR1czJ4N2hzS3Qxb19WYWxlRzNDdElUdTBZbXhLa3hld21vMzZyeE1YZWF1eVczOVp5ek1BZGlPOXFQYVpjRDM2YU55Z3VUXzQ2d0NBU3Y2d3JSRXhPY19UdEh6QUFwSHBUNndncVl3TmNpNV"
+    },
+    {
+      "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+      "link": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-24T00:01:20+00:00",
+      "summary": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028."
+    },
+    {
+      "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-24T00:00:00+00:00",
+      "summary": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz."
+    },
+    {
+      "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+      "link": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+      "source": "CNBC",
+      "category": "財經",
+      "lang": "en",
+      "published": "2026-12-23T23:58:09+00:00",
+      "summary": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data."
+    },
+    {
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-23T23:54:02+00:00",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+    },
+    {
+      "title": "記憶體空頭來臨？ 台股18檔總分析 - Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSGN2R2hrRDhyOW9qNXltZ0tTYVJHblVHMUwtT0hoclpQcU05Rk4tZXZMU25iUnh2SGM2bFg4RnhCc2pkTVJqalZWdmVaNjBNc0xFcE1HNFNJaExaYXROd3J4d1BhTWtPNzFFcG53SWk3UjVZc0o0bUFnUlMydllVOFZyZUhYTFRaQjJJWGRQWEhEczl3RjNzZmEwMXhxUC1zVktNTk5yTlQzVjk3NmxNX2dkdkdHdGNnbURBUUtBU2VCTXFKOThJYTNhMzktSXFGSnRwenBYNERTMTRNa21SUVhDcFU1SFRJeXQ4dUtrNFd5czg?oc=5",
+      "source": "Google 新聞・財經",
+      "category": "財經",
+      "lang": "zh",
+      "published": "2026-12-23T23:50:00+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSGN2R2hrRDhyOW9qNXltZ0tTYVJHblVHMUwtT0hoclpQcU05Rk4tZXZMU25iUnh2SGM2bFg4RnhCc2pkTVJqalZWdmVaNjBNc0xFcE1HNFNJaExaYXROd3J4d1BhTWtPNzFFcG53SWk3UjVZc0o0bUFnUlMydllVOFZyZUhYTFRaQjJJWGRQWEhEczl3RjNzZmEwMXhxUC1zVktNTk5yTlQzVjk3NmxNX2dkdk"
+    },
+    {
+      "title": "12／24盤前｜國安基金規模倍增、官股護盤前十大名單 唯一非電「這1檔」 - 工商時報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xZTBwOHYxYWRwMVprMnZhNHVYLVY0ZjBnLUN0ZHRzQXJmNExCYU56bnVSMmNqM2pQZzJsdDhQZy1DOWw3LUlTVlZfZ0ZQWFpqb3NiYjFjNG9tQVJGS0hB?oc=5",
+      "source": "Google 新聞・財經",
+      "category": "財經",
+      "lang": "zh",
+      "published": "2026-12-23T23:47:00+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xZTBwOHYxYWRwMVprMnZhNHVYLVY0ZjBnLUN0ZHRzQXJmNExCYU56bnVSMmNqM2pQZzJsdDhQZy1DOWw3LUlTVlZfZ0ZQWFpqb3NiYjFjNG9tQVJGS0hB?oc=5\" target=\"_blank\">12／24盤前｜國安基金規模倍增、官股護盤前十大名單 唯一非電「這1檔」</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">工商時報</font></li><"
+    },
+    {
+      "title": "半年燒掉近5,000億日圓！日產傳再找本田談合併 ADR飆漲近15% - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kTUN1VGJteXBwQWdabGxvVG1hOXNsaTFwbG1lTjNZTk9jTHZWMm9HUkZTUEpqaDd4VGNtTEFUVHBzdnRKZ2xwQ3NOTGtETndm?oc=5",
+      "source": "Google 新聞・財經",
+      "category": "財經",
+      "lang": "zh",
+      "published": "2026-12-23T23:43:01+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kTUN1VGJteXBwQWdabGxvVG1hOXNsaTFwbG1lTjNZTk9jTHZWMm9HUkZTUEpqaDd4VGNtTEFUVHBzdnRKZ2xwQ3NOTGtETndm?oc=5\" target=\"_blank\">半年燒掉近5,000億日圓！日產傳再找本田談合併 ADR飆漲近15%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">UDN</font></li><li><a href=\"https://new"
+    },
+    {
+      "title": "Myanmar to pause offensives over Christmas as air strikes continue",
+      "link": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-23T23:37:15+00:00",
+      "summary": "President Min Aung Hlaing says offensives will stop from December 24 to 26. The opposition calls the move untrustworthy."
+    },
+    {
+      "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+      "link": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-23T23:36:16+00:00",
+      "summary": "General Assembly unanimously approves Pollard as caretaker UN chief while Security Council remains split on successor."
+    },
+    {
+      "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying",
+      "link": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html",
+      "source": "CNBC",
+      "category": "財經",
+      "lang": "en",
+      "published": "2026-12-23T23:31:24+00:00",
+      "summary": "Wall Street is bullish on SpaceX following the space company's successful catch of two parts of one of its rockets, per several new analyst notes."
+    },
+    {
+      "title": "專家示警：明年台股可能跌更深　自曝只留3檔 - ETtoday財經雲",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JckZJb2NkTVNWd1dvNkEzcXlKMDhaWGZubWxobHZidGFGR3pxLTQxTlJqZ2cyZzBRNG5VQ1pyUEkzekJhcDVSZjVzQUNkQjNic0HSAVBBVV95cUxOWlM4cHJibnlwY2ZqSVg0eHI5VlBzNnM0VVRzeHpZLTB0LV82RlQ1Um9CbDNMdlliRHVkSHJyYUxHaUg2Z19mb0ZDYUJyQjFIMg?oc=5",
+      "source": "Google 新聞・財經",
+      "category": "財經",
+      "lang": "zh",
+      "published": "2026-12-23T23:24:00+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JckZJb2NkTVNWd1dvNkEzcXlKMDhaWGZubWxobHZidGFGR3pxLTQxTlJqZ2cyZzBRNG5VQ1pyUEkzekJhcDVSZjVzQUNkQjNic0HSAVBBVV95cUxOWlM4cHJibnlwY2ZqSVg0eHI5VlBzNnM0VVRzeHpZLTB0LV82RlQ1Um9CbDNMdlliRHVkSHJyYUxHaUg2Z19mb0ZDYUJyQjFIMg?oc=5\" target=\"_blan"
+    },
+    {
+      "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-23T23:23:27+00:00",
+      "summary": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire."
+    },
+    {
+      "title": "美議員示警：若對古巴動武 恐讓中國有理由攻打台灣 - 東森新聞",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LaWJPMW1RRFJJS1VuUjFGcXlBcjZZZUVaODg4TWxDa0JORzlrODFYVGcyTFlNdjVpTUxVcWFSMDdiSTlCTmxyMzE3QnM5a2V0NGx3?oc=5",
+      "source": "Google 新聞・國際",
+      "category": "國際",
+      "lang": "zh",
+      "published": "2026-12-23T23:12:00+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LaWJPMW1RRFJJS1VuUjFGcXlBcjZZZUVaODg4TWxDa0JORzlrODFYVGcyTFlNdjVpTUxVcWFSMDdiSTlCTmxyMzE3QnM5a2V0NGx3?oc=5\" target=\"_blank\">美議員示警：若對古巴動武 恐讓中國有理由攻打台灣</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">東森新聞</font></li><li><a href=\"https://news.goo"
+    },
+    {
+      "title": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-23T23:08:24+00:00",
+      "summary": "American artist Maggie Eileen painted a mural of baby Jesus in a Palestinian keffiyeh on Bethlehem&#039;s separation wall."
+    },
+    {
+      "title": "美財長：美中貿易休戰再延半年 至明年7/10 - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43T0tJMTI5cEZrbXBpUW50T2d2Y09yTkRxd3V1R29OZFN2WDlhMHJBVFJiYjc3QnRqT0ZmNzVKelRIT0xpVVBoY2NLY2x5SlJvUTZ1TVZMazhkdGxKODJJ0gFkQVVfeXFMUDFHMkZpOWJ5TFBxbjNhQVRHWnFYaGdqdFE3X3BXZDJzclJtWnk5ZXY1VlFoRU12T05tM2hOUl9DbGFzZXY5TUtVazk0U2FaUWFpM0lETE5lZTkwb0dWUk9kX2FyNw?oc=5",
+      "source": "Google 新聞・財經",
+      "category": "財經",
+      "lang": "zh",
+      "published": "2026-12-23T23:01:38+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE43T0tJMTI5cEZrbXBpUW50T2d2Y09yTkRxd3V1R29OZFN2WDlhMHJBVFJiYjc3QnRqT0ZmNzVKelRIT0xpVVBoY2NLY2x5SlJvUTZ1TVZMazhkdGxKODJJ0gFkQVVfeXFMUDFHMkZpOWJ5TFBxbjNhQVRHWnFYaGdqdFE3X3BXZDJzclJtWnk5ZXY1VlFoRU12T05tM2hOUl9DbGFzZXY5TUtVazk0U2FaUWFpM0"
+    },
+    {
+      "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+      "link": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-23T23:00:52+00:00",
+      "summary": "Japan has its version of Christmas - with lights, cake and, often, a date"
+    },
+    {
+      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-23T23:00:48+00:00",
+      "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence."
+    },
+    {
+      "title": "LTN經濟通》致死率高病毒 印度南部現蹤 - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nSVRhYXhobjdodUFUOUM0UHAydzJsQ3BqZTNZQ2taTFcxSVU2djJTbWtWR3JCS0xfbXVueWpJdHhjM0s1b0twNHJMcDZGQXVqN0IyS1E4ZkpLMTVwZnJr0gFkQVVfeXFMTlQ5cllGRktzMXpWaERYdEFLcTRvWWpiR3hfZ1l1NzlzcG9EMzNPajVOZE5KaTJTMVh4RTZsYlcwQ3gtSHZNaGtMSmpyVnRlVnN6UmYwUHJzb29vNUc5SzkxRDVnTA?oc=5",
+      "source": "Google 新聞・國際",
+      "category": "國際",
+      "lang": "zh",
+      "published": "2026-12-23T23:00:00+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nSVRhYXhobjdodUFUOUM0UHAydzJsQ3BqZTNZQ2taTFcxSVU2djJTbWtWR3JCS0xfbXVueWpJdHhjM0s1b0twNHJMcDZGQXVqN0IyS1E4ZkpLMTVwZnJr0gFkQVVfeXFMTlQ5cllGRktzMXpWaERYdEFLcTRvWWpiR3hfZ1l1NzlzcG9EMzNPajVOZE5KaTJTMVh4RTZsYlcwQ3gtSHZNaGtMSmpyVnRlVnN6Um"
+    },
+    {
+      "title": "股災煉金2／6月見1訊號果斷減碼！ 達人3600萬抄底路線曝 - Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQR1l1UzdxQnU0eVlaUkpLeTJkVl9vb09oeDYzVDJuTzB6Z3RKR045UkR1WkN3Wk1GcldoX05RYllTb05ZdkpMT09pS2I4Y1lENDRGd2tPU2pyMjRRbGozQ1I5RGRBX0lfVU1DcHc2MDNCYnVNdGZTRlBHdnpfcElvR190bEQzcEF3RVBYclVwQnZSX19xSjY2cW85Nm9KTDhWaHk3azFZTU1IVWJCZUdrdE1iUmNIUmZUVHh3VDNyR2xBc3ppeXpTOEtMbGpJTW5nYmhkQWs4TWppbHljUVhqYUhRc3FVMkd4b0h2MHNDc1RQdWJlUVU5YzgtSFE4YWJCLXA0WFRjMWVjT1NrejVxYXVLTmhpaG5BNmtJWThKSTZuMXdXNUZRQ0xaZnNSR0lVZWdqUGUxY3l6Xy14Rzk5b3hfazlFajFPNDlSSDFFRQ?oc=5",
+      "source": "Google 新聞・財經",
+      "category": "財經",
+      "lang": "zh",
+      "published": "2026-12-23T22:59:58+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwJBVV95cUxQR1l1UzdxQnU0eVlaUkpLeTJkVl9vb09oeDYzVDJuTzB6Z3RKR045UkR1WkN3Wk1GcldoX05RYllTb05ZdkpMT09pS2I4Y1lENDRGd2tPU2pyMjRRbGozQ1I5RGRBX0lfVU1DcHc2MDNCYnVNdGZTRlBHdnpfcElvR190bEQzcEF3RVBYclVwQnZSX19xSjY2cW85Nm9KTDhWaHk3azFZTU1IVWJCZUdrdE1iUmNIUmZUVH"
+    },
+    {
+      "title": "Chile shuts down major copper mine amid environmental contamination crisis",
+      "link": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-23T22:32:54+00:00",
+      "summary": "Anglo American executives face legal scrutiny over the country&#039;s &#039;greatest environmental tragedy&#039;."
+    },
+    {
+      "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+      "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+      "source": "CNBC",
+      "category": "財經",
+      "lang": "en",
+      "published": "2026-12-23T22:19:53+00:00",
+      "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients."
+    },
+    {
+      "title": "SpaceX首度承認限制烏克蘭星鏈服務！部分無人機失去戰力 馬斯克面臨國會追查 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SSGJtN1VQa0toU25Xc1A0aXhIYjhQZ3JFclB1RndOQ1pnTGphaWZLZ08tRWFiWmZVV1ctUmwtT2tHMXR6Q1dqaW82Q3JORE0?oc=5",
+      "source": "Google 新聞・財經",
+      "category": "財經",
+      "lang": "zh",
+      "published": "2026-12-23T22:17:32+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SSGJtN1VQa0toU25Xc1A0aXhIYjhQZ3JFclB1RndOQ1pnTGphaWZLZ08tRWFiWmZVV1ctUmwtT2tHMXR6Q1dqaW82Q3JORE0?oc=5\" target=\"_blank\">SpaceX首度承認限制烏克蘭星鏈服務！部分無人機失去戰力 馬斯克面臨國會追查</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">鉅亨網</font><strong><a href=\"https://news.goo"
+    },
+    {
+      "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
+      "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "財經",
+      "lang": "en",
+      "published": "2026-12-23T22:13:00+00:00",
+      "summary": "A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental Nutrition Assistance Program’s costs onto states."
+    },
+    {
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "source": "CNBC",
+      "category": "財經",
+      "lang": "en",
+      "published": "2026-12-23T22:12:49+00:00",
+      "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls."
+    },
+    {
+      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+      "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "財經",
+      "lang": "en",
+      "published": "2026-12-23T22:03:00+00:00",
+      "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports."
+    },
+    {
+      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "財經",
+      "lang": "en",
+      "published": "2026-12-23T22:00:00+00:00",
+      "summary": "“He’s promised to pay me back in full by the end of March.”"
+    },
+    {
+      "title": "美股收盤》美中貿易休戰延長！道瓊重返5萬點 台積電ADR走揚 - 自由財經",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lNjN0Zmc1YzV6M3l3bi0wMTkxUzJxOXYxVktKV0pKZXNxQ3dSSnJrVEdyd0RpbWNLMGlidVNpcEw4bllWbmVrckowZUJMSDd1UHQyaW1BRHpFQUoyWDFZ0gFkQVVfeXFMT3BFUU1Tc3Q5U0hfM3B1MVRHWG84ejliOUlCczlDM2lBWUhUSzY3aTJPejJZRWFyUjFXWUwzRW5kZW15UWZ5SVM4ZXRyVXY3Vy1pNEVFbEJHLXZzMzZaSU9qektjNg?oc=5",
+      "source": "Google 新聞・財經",
+      "category": "財經",
+      "lang": "zh",
+      "published": "2026-12-23T21:59:59+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lNjN0Zmc1YzV6M3l3bi0wMTkxUzJxOXYxVktKV0pKZXNxQ3dSSnJrVEdyd0RpbWNLMGlidVNpcEw4bllWbmVrckowZUJMSDd1UHQyaW1BRHpFQUoyWDFZ0gFkQVVfeXFMT3BFUU1Tc3Q5U0hfM3B1MVRHWG84ejliOUlCczlDM2lBWUhUSzY3aTJPejJZRWFyUjFXWUwzRW5kZW15UWZ5SVM4ZXRyVXY3Vy1pNE"
+    },
+    {
+      "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+      "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+      "source": "CNBC",
+      "category": "財經",
+      "lang": "en",
+      "published": "2026-12-23T21:55:01+00:00",
+      "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service."
+    },
+    {
+      "title": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-23T21:54:24+00:00",
+      "summary": "The Trump administration agreed to sell the American Red Cross’s historic headquarters to a private foundation."
+    },
+    {
+      "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
+      "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "財經",
+      "lang": "en",
+      "published": "2026-12-23T21:44:00+00:00",
+      "summary": "The artificial-intelligence company has returned to a $2 trillion valuation"
+    },
+    {
+      "title": "South Korean students protest ousting of Supreme Court chief justice",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-23T21:43:40+00:00",
+      "summary": "Thousands of South Korean students protest the government&#039;s push to oust the Supreme Court chief justice."
+    },
+    {
+      "title": "International force to deploy to Gaza by February: Board of Peace official",
+      "link": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-23T21:43:13+00:00",
+      "summary": "Board of Peace senior adviser Gruenbaum says Hamas must demilitarise, diplomatic pathway has &#039;concrete timeline&#039;."
+    },
+    {
+      "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+      "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+      "source": "CNBC",
+      "category": "財經",
+      "lang": "en",
+      "published": "2026-12-23T21:37:12+00:00",
+      "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap."
+    },
+    {
+      "title": "Borrowing to eat: How Yemeni families are surviving on credit",
+      "link": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-23T21:34:45+00:00",
+      "summary": "Grocery shop owners in Yemen grapple with unpaid debts, forcing tough choices between helping others and staying afloat."
+    },
+    {
+      "title": "Beirut port blast: Are victims’ families closer to justice?",
+      "link": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-23T21:33:30+00:00",
+      "summary": "A Lebanese judge has indicted more than 50 people, but the families could still wait years for a verdict."
+    },
+    {
+      "title": "Is Trump planning to invade Cuba? What we know",
+      "link": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-23T21:33:27+00:00",
+      "summary": "US military drills near Guantanamo Bay raise tensions as Cuba&#039;s top envoy in Washington says Havana is &#039;not a threat&#039;."
+    },
+    {
+      "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
+      "link": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-23T21:32:01+00:00",
+      "summary": "Torrential rain inundates the region, leaving 34 Bolivian miners trapped, thousands displaced across Paraguay and Peru."
+    },
+    {
+      "title": "黎智英急性肝衰竭住院 美英加促釋放 - Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPOG5hOXJxS1hGQTdMaGxqb2dTUVRPbjBoQ3dPYVRMcTI3WTk3YTBxcVhlNWNvZGtucC1YQ2d2U0FsVEFLNXBYX1lsNXowVnBPOHJRS05vWnRlZ245cUZ6SlVWWE9EZkxsT1lKOGhzTm5DT0Fncy1uOWt6ZC0wcXJiSzFKRXR3ZVp0b3NCQ0pPWHB1cG5hVWxOa3Rpc2ttVFYyTWVOUU5hSk1xQkhiX0VIUjZHRmZ5XzNSdmpFZnU3UUdYQjNZVlp1Tk5NZUNvSmEwMWQ1Nm9CWEM4LW1ydnU4TGc5azNrRjFOd05jUlFfOHdDTk9NNGJCV080YzQ2RXJxNkEzVHNfTmtLM0lYMldrdWZJa2w?oc=5",
+      "source": "Google 新聞・國際",
+      "category": "國際",
+      "lang": "zh",
+      "published": "2026-12-23T21:30:00+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMilAJBVV95cUxPOG5hOXJxS1hGQTdMaGxqb2dTUVRPbjBoQ3dPYVRMcTI3WTk3YTBxcVhlNWNvZGtucC1YQ2d2U0FsVEFLNXBYX1lsNXowVnBPOHJRS05vWnRlZ245cUZ6SlVWWE9EZkxsT1lKOGhzTm5DT0Fncy1uOWt6ZC0wcXJiSzFKRXR3ZVp0b3NCQ0pPWHB1cG5hVWxOa3Rpc2ttVFYyTWVOUU5hSk1xQkhiX0VIUjZHRm"
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "財經",
+      "lang": "en",
+      "published": "2026-12-23T21:30:00+00:00",
+      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
+    },
+    {
+      "title": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
+      "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "財經",
+      "lang": "en",
+      "published": "2026-12-23T21:22:00+00:00",
+      "summary": "The U.S. stock market will close early at 1 p.m. ET on Thursday, and stay closed Friday for Christmas Day. Banks and mail delivery will also be affected."
+    },
+    {
+      "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
+      "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "財經",
+      "lang": "en",
+      "published": "2026-12-23T21:04:00+00:00",
+      "summary": "‘One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone’"
+    },
+    {
+      "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+      "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+      "source": "CNBC",
+      "category": "財經",
+      "lang": "en",
+      "published": "2026-12-23T21:02:02+00:00",
+      "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing."
+    },
+    {
+      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "財經",
+      "lang": "en",
+      "published": "2026-12-23T21:00:00+00:00",
+      "summary": "“If they can afford a $1,000 dog, they don’t need my help.”"
+    },
+    {
+      "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-23T20:45:07+00:00",
+      "summary": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire"
+    },
+    {
+      "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+      "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-23T20:42:49+00:00",
+      "summary": "Canada summons Moscow&#039;s ambassador after a Russian drone hit a Canadian diplomatic residential building in Kyiv."
+    },
+    {
+      "title": "Is Iran’s influence in the Middle East waning?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-23T20:29:35+00:00",
+      "summary": "Drone strike near Baghdad kills commander of an Iran-aligned Iraqi armed group."
+    },
+    {
+      "title": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
+      "link": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
+      "source": "CNBC",
+      "category": "財經",
+      "lang": "en",
+      "published": "2026-12-23T20:23:56+00:00",
+      "summary": "Goldman's best days aren't necessarily behind it. Here's what the bank needs to do to reignite shares in the new year."
+    },
+    {
+      "title": "‘Toyflation’ hits Christmas gift prices in US",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-23T20:01:07+00:00",
+      "summary": "Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs."
+    },
+    {
+      "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-23T19:55:03+00:00",
+      "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years."
+    },
+    {
+      "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+      "link": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-23T19:50:40+00:00",
+      "summary": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra."
+    },
+    {
+      "title": "力挺黃仁勳有回報？馬斯克擬砸2,500億美元掃貨輝達晶片 享折扣還能插隊！ - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83X0M0WU1iREt5Z2ZDS0Jnak5nSzg4aE9mSGItaFhwWXJDOE1weWRJOFRFdkF3MUs4NVVyM2x5ZVF5TlBmUE12Wllxck9DLTQ?oc=5",
+      "source": "Google 新聞・財經",
+      "category": "財經",
+      "lang": "zh",
+      "published": "2026-12-23T19:50:30+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE83X0M0WU1iREt5Z2ZDS0Jnak5nSzg4aE9mSGItaFhwWXJDOE1weWRJOFRFdkF3MUs4NVVyM2x5ZVF5TlBmUE12Wllxck9DLTQ?oc=5\" target=\"_blank\">力挺黃仁勳有回報？馬斯克擬砸2,500億美元掃貨輝達晶片 享折扣還能插隊！</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">鉅亨網</font><strong><a href=\"https://news.googl"
+    },
+    {
+      "title": "Dozens dead in second landslide to hit Peru in a week",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-23T19:48:32+00:00",
+      "summary": "At least 34 people were killed and more than 100 others were injured after a landslide struck southern Peru’s San Gaban."
+    },
+    {
+      "title": "US confirms death of Mahmood Habibi after more than four years missing",
+      "link": "https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-23T19:40:49+00:00",
+      "summary": "Washington says it is working to bring Habibi’s remains home after confirming his death earlier this week."
+    },
+    {
+      "title": "川普再揮關稅大刀！進口無煙煤「重課100%」 台灣稅率上限曝光 - Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPUEZ3N2xaU1RMYVNEam5iaG52UnFPa2VMRk9idWR1WGF0ZFZQOF9LQUpGNGI0VEEzcHE5cWQyWW9kNWVfOEJpdnN5Y2Vtb1Q1R0VJeEdJYVFkelJDdWNxX2t3S3FkS3o2S3B0YzM5V2JBU2NrSXI5M0Fkdkp6TkxQTzdyQnR1ZzBjQ2pjSFF6WGlDOTFTTk05VmVfRW5mcGxTRnR0WDJJSFJqQnRjUThNSkxIaVB1Vmh2ckxmM0p3ejdYUjBfMF9KOW1LUkFTSXRGVFFHaE1zY0FlWjR4amVzc09VbzRNX0FFckFtZ1BlVkJVWEZEdzRmaDMzODhNeVFMQkJoWENYcEFXQk1KTmhaYWtIRHdYTl8zN2I1ZEtFVUgzdXRidVRuU3JzNDNCRzVmdEVkOG5FcDZLN1Jxa3d6YjJ0bUJvU05veXBLZlpGR3dOY05HekljenFKQ0diNVlnRW5xZmZYcmV3RW5XV1Vr?oc=5",
+      "source": "Google 新聞・國際",
+      "category": "國際",
+      "lang": "zh",
+      "published": "2026-12-23T19:00:00+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMi7wJBVV95cUxPUEZ3N2xaU1RMYVNEam5iaG52UnFPa2VMRk9idWR1WGF0ZFZQOF9LQUpGNGI0VEEzcHE5cWQyWW9kNWVfOEJpdnN5Y2Vtb1Q1R0VJeEdJYVFkelJDdWNxX2t3S3FkS3o2S3B0YzM5V2JBU2NrSXI5M0Fkdkp6TkxQTzdyQnR1ZzBjQ2pjSFF6WGlDOTFTTk05VmVfRW5mcGxTRnR0WDJJSFJqQnRjUThNSkxIaV"
+    },
+    {
+      "title": "輝達晶片不賣了？黃仁勳「全面回歸」揭新制可疑客戶改採租賃模式- 日報 - 工商時報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sTk82bF91RXBtS1czY1RTN0ptTmlpR1RtYWJJaVg0bVdvM2ZaVklEdTBiX0R4RHFMMFNNeGJvZzV4THVLWnRTRWFXSHBOVWIxcFNTQklod1NHUEo1Z1Br?oc=5",
+      "source": "Google 新聞・財經",
+      "category": "財經",
+      "lang": "zh",
+      "published": "2026-12-23T19:00:00+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sTk82bF91RXBtS1czY1RTN0ptTmlpR1RtYWJJaVg0bVdvM2ZaVklEdTBiX0R4RHFMMFNNeGJvZzV4THVLWnRTRWFXSHBOVWIxcFNTQklod1NHUEo1Z1Br?oc=5\" target=\"_blank\">輝達晶片不賣了？黃仁勳「全面回歸」揭新制可疑客戶改採租賃模式- 日報</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">工商時報</font></li><li"
+    },
+    {
+      "title": "輝達晶片風波／技嘉、華碩率先被美點名 2關鍵內幕大公開 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JZWlrTVZseWp3OWU3Y1haLWdRczJxVVo1ZXJFbWxabldETzNRMFVHUzhiaFlZTzFkNnJra0RydUpMQnNmcS1fNFVULVNxME5U0gFWQVVfeXFMTjV3QXJITVctaFVld0dfLXFXRHFKaWJpNXNGTjhtV015d1dQTF96cTNoUnREcHJTc0RieHdmMmZtRVM1V0NBS1dVWWwtdkJMbEtBcC1ra2c?oc=5",
+      "source": "Google 新聞・財經",
+      "category": "財經",
+      "lang": "zh",
+      "published": "2026-12-23T18:43:36+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JZWlrTVZseWp3OWU3Y1haLWdRczJxVVo1ZXJFbWxabldETzNRMFVHUzhiaFlZTzFkNnJra0RydUpMQnNmcS1fNFVULVNxME5U0gFWQVVfeXFMTjV3QXJITVctaFVld0dfLXFXRHFKaWJpNXNGTjhtV015d1dQTF96cTNoUnREcHJTc0RieHdmMmZtRVM1V0NBS1dVWWwtdkJMbEtBcC1ra2c?oc=5\" target=\""
+    },
+    {
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-23T18:43:15+00:00",
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+    },
+    {
+      "title": "U.S. new home sales drop to more than four-year low in November",
+      "link": "https://www.cnbc.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november.html",
+      "source": "CNBC",
+      "category": "財經",
+      "lang": "en",
+      "published": "2026-12-23T18:42:14+00:00",
+      "summary": "Sales of new U.S. single-family homes fell to their lowest level in more than four years in November as higher mortgage rates dampened demand."
+    },
+    {
+      "title": "AI開始反過來管人類？Anthropic研究員爆：代理自訂規則 不准我做事 - 鉅亨網",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzTmhnQVp6SVVWVmp1bXNyMVRaX0lBdTc0VnA2RmZuYlpkS0ZzSVhydXpHRFhVRlZTRGxBcF9pYnpfT1FuUXdFYk9SbV9CVkk?oc=5",
+      "source": "Google 新聞・財經",
+      "category": "財經",
+      "lang": "zh",
+      "published": "2026-12-23T18:01:41+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzTmhnQVp6SVVWVmp1bXNyMVRaX0lBdTc0VnA2RmZuYlpkS0ZzSVhydXpHRFhVRlZTRGxBcF9pYnpfT1FuUXdFYk9SbV9CVkk?oc=5\" target=\"_blank\">AI開始反過來管人類？Anthropic研究員爆：代理自訂規則 不准我做事</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">鉅亨網</font></li><li><a href=\"https://n"
     },
     {
       "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
@@ -26,33 +773,6 @@
       "summary": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China."
     },
     {
-      "title": "Stocks making the biggest moves Wednesday: Rare earth miners, AI chipmakers, Anthropic & more",
-      "link": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html",
-      "source": "CNBC",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-23T17:02:23+00:00",
-      "summary": "Follow along as CNBC highlights the biggest moves of the day."
-    },
-    {
-      "title": "Is NATO still fit for purpose? Military chief on a changing threat",
-      "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T17:00:00+00:00",
-      "summary": "NATO&#039;s military chief says the alliance is investing in filling gaps as the US scales down its commitments."
-    },
-    {
-      "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
-      "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-23T16:59:00+00:00",
-      "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports."
-    },
-    {
       "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
       "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -60,15 +780,6 @@
       "lang": "en",
       "published": "2026-12-23T16:56:28+00:00",
       "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify."
-    },
-    {
-      "title": "AI is hungry for energy and debt — and individual investors could help feed it in 2027",
-      "link": "https://www.marketwatch.com/story/ai-is-hungry-for-energy-and-debt-and-individual-investors-could-help-feed-it-in-2027-fb6291e3?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-23T16:55:00+00:00",
-      "summary": "“Prepay” energy municipal bonds are a new frontier for AI funding."
     },
     {
       "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
@@ -80,33 +791,6 @@
       "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia."
     },
     {
-      "title": "U.S. new home sales drop to more than four-year low in November",
-      "link": "https://www.cnbc.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november.html",
-      "source": "CNBC",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-23T16:51:43+00:00",
-      "summary": "Sales of new U.S. single-family homes fell to their lowest level in more than four years in November as higher mortgage rates dampened demand."
-    },
-    {
-      "title": "Investors who lost faith in the bull this year paid the price",
-      "link": "https://www.cnbc.com/2026/12/23/-investors-who-lost-faith-in-the-bull-this-year-paid-the-price.html",
-      "source": "CNBC",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-23T16:44:27+00:00",
-      "summary": "Investors who missed the S&amp;P 500’s 10 best trading days this year would have suffered a 16% loss, according to a Fundstrat analysis."
-    },
-    {
-      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-      "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-23T16:43:00+00:00",
-      "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason."
-    },
-    {
       "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
       "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
       "source": "CNBC",
@@ -116,76 +800,22 @@
       "summary": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress."
     },
     {
-      "title": "People in Lebanon adapt to protests and road closures",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
-      "source": "Al Jazeera",
+      "title": "中國又有不明病毒？多間醫院大爆滿 病床0空位影片曝光 - 自由時報",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YemFscjN4bVhHS0xfZVMwWWVkS2JGdUxkY3BNcTdwck52X055am1hRmRLQTExclJZbFhiSUFtRDFDYklVVEJuU29MTUtUMzJqZU9FZDlJa2xDSTNhN3A5bjhWVjdhUdIBa0FVX3lxTE1seHNrX01idnFSY0JrVjJ6dGpvVnJZS1BlQ1BxNV9fV1lUMjlWeUdNLXQwQ3pPY3NlcFJBYVJUSGtHSnFEeTV6b2dLTnYySmNCdHZDbXdYSXBqYzJ6cHZkVnNCR2RDSnlZdnVr?oc=5",
+      "source": "Google 新聞・國際",
       "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T16:38:11+00:00",
-      "summary": "People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week."
+      "lang": "zh",
+      "published": "2026-12-23T16:32:00+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YemFscjN4bVhHS0xfZVMwWWVkS2JGdUxkY3BNcTdwck52X055am1hRmRLQTExclJZbFhiSUFtRDFDYklVVEJuU29MTUtUMzJqZU9FZDlJa2xDSTNhN3A5bjhWVjdhUdIBa0FVX3lxTE1seHNrX01idnFSY0JrVjJ6dGpvVnJZS1BlQ1BxNV9fV1lUMjlWeUdNLXQwQ3pPY3NlcFJBYVJUSGtHSnFEeTV6b2dLTn"
     },
     {
-      "title": "The AI investment boom drove the economy in 2026. Is it running out of steam?",
-      "link": "https://www.marketwatch.com/story/the-ai-investment-boom-drove-the-economy-in-2026-is-it-running-out-of-steam-c8f7725c?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-23T16:35:00+00:00",
-      "summary": "AI skepticism has pummeled the stock market in the past month."
-    },
-    {
-      "title": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
-      "link": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
-      "source": "Al Jazeera",
+      "title": "韓國大學生寒冬上街發聲盼成為不畏任何權力的世代| 國際 - 中央社 CNA",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TZGkzb0ZMbEpKT1Npd3J5a0N1QnEta0owLXJrdXBfVktEcERtdTgxUGkydkVLRlB1b1pSLWR2X2w3WjlISGlkcFNLd1RhQzBYemRsbXhXNDJ6STNjSncw?oc=5",
+      "source": "Google 新聞・國際",
       "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T16:34:23+00:00",
-      "summary": "Masked settler attacks, home demolitions and &#039;Greater Jerusalem&#039; settlement plans squeeze West Bank Palestinians."
-    },
-    {
-      "title": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
-      "link": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
-      "source": "CNBC",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-23T16:30:04+00:00",
-      "summary": "You could be earning more interest in a higher-yielding savings account, but sometimes switching banks or opening a new account may not be worth the hassle."
-    },
-    {
-      "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-      "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-23T16:23:00+00:00",
-      "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild."
-    },
-    {
-      "title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
-      "link": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
-      "source": "CNBC",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-23T16:22:33+00:00",
-      "summary": "Mike Khouw breaks down an options trade in Chewy."
-    },
-    {
-      "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
-      "link": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T16:12:58+00:00",
-      "summary": "The country is the third to boycott next year&#039;s competition after Ireland and the Netherlands."
-    },
-    {
-      "title": "Toyota and Nissan reportedly in talks on engine cooperation",
-      "link": "https://www.cnbc.com/2026/12/23/toyota-and-nissan-reportedly-in-talks-on-engine-cooperation.html",
-      "source": "CNBC",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-23T16:07:23+00:00",
-      "summary": "Toyota has approached Nissan about cooperating on engines and offered to supply it with hybrid technology, a person familiar with the matter told Reuters."
+      "lang": "zh",
+      "published": "2026-12-23T16:07:00+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TZGkzb0ZMbEpKT1Npd3J5a0N1QnEta0owLXJrdXBfVktEcERtdTgxUGkydkVLRlB1b1pSLWR2X2w3WjlISGlkcFNLd1RhQzBYemRsbXhXNDJ6STNjSncw?oc=5\" target=\"_blank\">韓國大學生寒冬上街發聲盼成為不畏任何權力的世代| 國際</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中央社 CNA</font></li><li><a "
     },
     {
       "title": "Trump leaves open whether he’ll sign AI chip export control bill",
@@ -206,78 +836,6 @@
       "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
     },
     {
-      "title": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
-      "link": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-23T16:00:00+00:00",
-      "summary": "Americans’ financial lives are quickly getting tied to AI’s future — and all the challenges and opportunities of the technology."
-    },
-    {
-      "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
-      "link": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T15:52:23+00:00",
-      "summary": "The country recorded its first case in October, linked to a traveller who came to Kenya from the DRC."
-    },
-    {
-      "title": "You could have over $400 in unused perks hiding in your subscriptions",
-      "link": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-23T15:46:00+00:00",
-      "summary": "Time to check whether those recurring charges are worth your hard-earned money."
-    },
-    {
-      "title": "Iran’s strategy for a wider war and building economic resilience",
-      "link": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T15:43:05+00:00",
-      "summary": "Tehran is expanding the scope of military deterrence while restructuring the economy to withstand the US sanctions."
-    },
-    {
-      "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
-      "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-23T15:40:00+00:00",
-      "summary": "More than 70 million children have a “Trump account” in their name, and more than 30 million accounts have funds waiting to be claimed."
-    },
-    {
-      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-      "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-23T15:39:00+00:00",
-      "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it."
-    },
-    {
-      "title": "Chelsea’s Cole Palmer has home burgled during Premier League game",
-      "link": "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T15:35:54+00:00",
-      "summary": "England forward&#039;s house on London&#039;s outskirts burgled while playing game against Aston Villa in Premier League."
-    },
-    {
-      "title": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows",
-      "link": "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html",
-      "source": "CNBC",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-23T15:35:38+00:00",
-      "summary": "Claude Opus 5.6 and Sonnet 5.6 cost the same per token as their predecessors. Analysts are watching whether stronger models will lift paid usage."
-    },
-    {
       "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
       "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -285,15 +843,6 @@
       "lang": "en",
       "published": "2026-12-23T15:26:37+00:00",
       "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
-    },
-    {
-      "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-      "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-      "source": "CNBC",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-23T15:16:06+00:00",
-      "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year."
     },
     {
       "title": "Pet owners given more information on vet costs as reforms kick in",
@@ -305,49 +854,13 @@
       "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans"
     },
     {
-      "title": "England cricketer Carse reprimanded over nightclub incident but escapes ban",
-      "link": "https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T15:05:33+00:00",
-      "summary": "Reprimand follows incident in which fast bowler was handcuffed by police on suspicion of being drunk and disorderly."
-    },
-    {
-      "title": "你也買了嗎？ 光通訊王者的它被外資降評 - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNOHlwQ0dqTlUyWGdRaFVLbmQ2NUsxZng4Tk50ZmYtVFA5c3RkSTRhbHNJZUZybW5wUm9Ob2x1dGdpWWhxWkNYa2RUXzIzTnh1enFlaERibEw3NlJfeW9KNTh1SU91eWtOS2FuWlhpaGNCc0s1QjFOQ3lEbHZuZURBMVZyUkNOUDJ5a1BlazhiaW1RSTBEeEVMemxJM0RZcTBtSmJJcGdhX2l5b3FjM1Zkc0pNWHFWcHpUTzUxQVhUQmtuTnI5OUNtQzExcWdOOGZhUFpYUHFqN2xkdENTdmQ3V0kzM2Z5aDljdkpMbV9xSjJtbkhsUC1jd2lOV2R2SExHaEtkbG1uV3ZIcWlfdm9JakxoYjViRXBVTXpvdG41b2E?oc=5",
+      "title": "快訊／美國11月PCE出爐！費半開盤「跳水又V轉」 台指期夜盤漲逾500點 - TVBS新聞",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mcHhFSUtXclh2bThTb2pnV0xfTkJqYlBrcV85c3kxRGtzbldoMGU2dENxc2pxSnJzU2VLSUExWExpMGRFZHVLTzFRb1NYMGc?oc=5",
       "source": "Google 新聞・財經",
       "category": "財經",
       "lang": "zh",
-      "published": "2026-12-23T15:05:00+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMioAJBVV95cUxNOHlwQ0dqTlUyWGdRaFVLbmQ2NUsxZng4Tk50ZmYtVFA5c3RkSTRhbHNJZUZybW5wUm9Ob2x1dGdpWWhxWkNYa2RUXzIzTnh1enFlaERibEw3NlJfeW9KNTh1SU91eWtOS2FuWlhpaGNCc0s1QjFOQ3lEbHZuZURBMVZyUkNOUDJ5a1BlazhiaW1RSTBEeEVMemxJM0RZcTBtSmJJcGdhX2l5b3FjM1Zkc0pNWH"
-    },
-    {
-      "title": "Republicans are losing faith in the economy under Trump, surveys show",
-      "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
-      "source": "CNBC",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-23T15:03:18+00:00",
-      "summary": "The Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms."
-    },
-    {
-      "title": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T15:03:08+00:00",
-      "summary": "Footage shows Ukrainians taking shelter in a Kyiv metro station during an air raid alert on Wednesday"
-    },
-    {
-      "title": "砍在阿呆谷別退場！專家喊「轉進這兩檔」至少睡得著覺 - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNdkpmbXdTQm5VSDFqX3NDdmtkSUUzVFVKY3hZSWxxWmctOGN0RjItMlhfc1diWFE2cWlVUl9PMmVwRVlOSW1PR2lqaWkzZk83QmNmTmhudUFmNHNpVGJFTndzQnluNFlYSVU3anc1alN5N3pPeDB2VVZIZ1dEZmtSc1JyWlVnS1RSa0hrUHR6M1ZSYWN1d0VVVlYzYVhIVFJWaHhZYWotRlVvV3E4TlNjaVJfWUR6eXd3QjhVbzB1NUxudVRjMFdTN1VKdlIzTEVkbVNDUXFTT2F5VjZjaERKeGstX284amNSWVhxekFtYm5qdTFfMFMyZ1ZGOTdnOWlHa0R5d21WRnZWTXNQUEoya1hQRDJLRzZVZXhlZzVFTWRMR2xBSmRFaG5PM3FCTkNQMEJLcXZHNmpKdTN5Y3c1OUtxbU9HTnB6U3c2RGx0WEF6YkNZVUlfSW5kOUZhaW8?oc=5",
-      "source": "Google 新聞・財經",
-      "category": "財經",
-      "lang": "zh",
-      "published": "2026-12-23T14:54:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wJBVV95cUxNdkpmbXdTQm5VSDFqX3NDdmtkSUUzVFVKY3hZSWxxWmctOGN0RjItMlhfc1diWFE2cWlVUl9PMmVwRVlOSW1PR2lqaWkzZk83QmNmTmhudUFmNHNpVGJFTndzQnluNFlYSVU3anc1alN5N3pPeDB2VVZIZ1dEZmtSc1JyWlVnS1RSa0hrUHR6M1ZSYWN1d0VVVlYzYVhIVFJWaHhZYWotRlVvV3E4TlNjaVJfWUR6eXd3Qj"
+      "published": "2026-12-23T14:53:00+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mcHhFSUtXclh2bThTb2pnV0xfTkJqYlBrcV85c3kxRGtzbldoMGU2dENxc2pxSnJzU2VLSUExWExpMGRFZHVLTzFRb1NYMGc?oc=5\" target=\"_blank\">快訊／美國11月PCE出爐！費半開盤「跳水又V轉」 台指期夜盤漲逾500點</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TVBS新聞</font></li><li><a href=\"https:"
     },
     {
       "title": "Earn 4% with this CD and take your money out whenever you want",
@@ -359,61 +872,7 @@
       "summary": "No-penalty CDs from Marcus by Goldman Sachs combine a healthy APY with a low deposit requirement and the freedom to access your money in an emergency."
     },
     {
-      "title": "〈美股早盤〉聖誕行情卡關？通膨超預期、晶片股走弱 那指開低 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lQ25UTVljV2pYaVpsc2xBcy1HRFRBY1Y2Vkkya3lFNGFGZGdNWW12X3JNenNuazkxR0lWUlg4LWZnUjVFaEtRQUdUb01UYkk?oc=5",
-      "source": "Google 新聞・財經",
-      "category": "財經",
-      "lang": "zh",
-      "published": "2026-12-23T14:42:57+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lQ25UTVljV2pYaVpsc2xBcy1HRFRBY1Y2Vkkya3lFNGFGZGdNWW12X3JNenNuazkxR0lWUlg4LWZnUjVFaEtRQUdUb01UYkk?oc=5\" target=\"_blank\">〈美股早盤〉聖誕行情卡關？通膨超預期、晶片股走弱 那指開低</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">鉅亨網</font></li><li><a href=\"https://news.goog"
-    },
-    {
-      "title": "Argentine president mocks opposition members of parliament",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/argentine-president-mocks-opposition-members-of-parliament?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T14:39:57+00:00",
-      "summary": "Argentina’s President Javier Milei mocked opposition lawmakers with fake crying gestures in parliament"
-    },
-    {
-      "title": "OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way",
-      "link": "https://www.cnbc.com/make-it/2026/12/23/openai-ai-agents-virtual-wedding-procrastination.html",
-      "source": "CNBC",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-23T14:34:02+00:00",
-      "summary": "\"It seems you can't erase the human urge to disengage and distract from soul-crushing work. Even for workers without souls,\" writes Ilana Gordon."
-    },
-    {
-      "title": "Man United’s Lammens says Forest game is ‘most important of our lives’",
-      "link": "https://www.aljazeera.com/sports/2026/12/23/man-uniteds-lammens-says-forest-game-is-most-important-of-our-lives?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T14:27:33+00:00",
-      "summary": "Manchester United goalkeeper Senne Lammens supercharges Sunday&#039;s Premier League relegation scrap with Nottingham Forest."
-    },
-    {
-      "title": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T14:16:50+00:00",
-      "summary": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza"
-    },
-    {
-      "title": "【美股盤前】博通搶市 輝達地位難保？外媒急喊：免驚 - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOMFliSlpVSVIteEhFLUxwTGhveDRROWlQZTlnVnRQc3J6aW5XYTFNbTc3VHB6VzlmOEtaX0VJbTBWZldQa3J5NFJfdmpJUGw1a3pYdDE4eWZEbENWRVhLWV9kdGZod01KNy1lNjkyN21GUVlzampWVWtsVGYzUFJMMTFaNUxWZkN0aGdCc3p4Y1dEQU5CX1JGRUQ1RC1iaEEtYmI5cFVDRWJkaml3OVJNZVM1b29DeW82U2prMWtkN0JVMXNEeW55MFdXb3JRZ0J4QVVoLVVOTmlhNlRjZ3NVNzFzdmFBUmMtVk5CNWNZZ3Q0YlJjbm1XUXhQLTFoMzJ0LXdSakxlYUs0dmtYdWpycmtWS0VvSHFJTWhLWDF4dVp2X2R6MllFVmhwMkdlY3ZQZ0dDN1FrV2JPTzFFM1dLQ3d3SHdhS0w4?oc=5",
-      "source": "Google 新聞・財經",
-      "category": "財經",
-      "lang": "zh",
-      "published": "2026-12-23T14:15:00+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiyAJBVV95cUxOMFliSlpVSVIteEhFLUxwTGhveDRROWlQZTlnVnRQc3J6aW5XYTFNbTc3VHB6VzlmOEtaX0VJbTBWZldQa3J5NFJfdmpJUGw1a3pYdDE4eWZEbENWRVhLWV9kdGZod01KNy1lNjkyN21GUVlzampWVWtsVGYzUFJMMTFaNUxWZkN0aGdCc3p4Y1dEQU5CX1JGRUQ1RC1iaEEtYmI5cFVDRWJkaml3OVJNZVM1b2"
-    },
-    {
-      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+      "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
       "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "國際",
@@ -422,40 +881,13 @@
       "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten."
     },
     {
-      "title": "Our top 10 things to watch in the stock market Wednesday",
-      "link": "https://www.cnbc.com/investingclub/2026/12/23/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
-      "source": "CNBC",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-23T14:05:59+00:00",
-      "summary": "The November PCE came in hotter than expected."
-    },
-    {
-      "title": "Man City’s Maresca defends under-fire Donnarumma as Newcastle trip looms",
-      "link": "https://www.aljazeera.com/sports/2026/12/23/man-citys-maresca-defends-under-fire-keeper-donnarumma-mistakes-happen?traffic_source=rss",
-      "source": "Al Jazeera",
+      "title": "認識3個月就嫁！馬景濤前妻棄事業「在家育兒」10年婚仍生變 主因曝 - Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMilANBVV95cUxOUmVBc2o4NXBId1VxN200NWRKWURGVTl3akcwWEJTeGpwWHRheTVKT2pNMkZlQkt0WmhlSVF1RURxSFdXQkpjX3ZlamMwTGtZUmJ6VUVLdnpabnZzcTVTeW92THNUcEcwNUtwaC11RF9sM2lkNThvTjlPWGdXMldLcUZwdm5FalBZQ0pJN2NpdDVqSU83R0poTm9EZTc1Z2hYMGN5ZXNTblZaZDk3LVpPWmdrZXdUUFZyVFhxb3k1VHJ1cjJSYWpCUjhBc3A3MzBfMWI1Ml9RMUtYaE9iSG12R21BTXpTSlZ4bkhmZmRWbnhBbHFJZ2x6Y2xDajcxdFRIOU5fYTJrTVFRYXhiQU54ZThLdGttV0dvQ1ZLSXBaamF3dXJ0NnJUcVNtek16WTdiWmVOZTlfQkJZRTI2Y1U0SUo2cFdaai1JX1VJQlZWUGlhM1c0SVFZZmlleERSaGducjYxOHk1ZkxLYUNGOXA5T0ZrVlhWTmZxaldSNkdlX25KaHg5eXVxVDBzaGQ5ekVJeU1tYw?oc=5",
+      "source": "Google 新聞・國際",
       "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T14:03:45+00:00",
-      "summary": "Italy&#039;s Gianluigi Donnarumma has made five errors ​leading directly to goals this season, threatening City&#039;s title tilt."
-    },
-    {
-      "title": "Maradona fans relive Argentina icon’s death as doctors sentenced to prison",
-      "link": "https://www.aljazeera.com/sports/2026/12/23/maradona-fans-relieve-argentina-icons-death-as-doctors-sentenced-to-prison?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T14:03:25+00:00",
-      "summary": "Some fans wanted tougher sentences for members of Maradona&#039;s medical team convicted on charges related to his death."
-    },
-    {
-      "title": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
-      "link": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T13:53:39+00:00",
-      "summary": "Analysts say the selective implementation of Trump’s peace plan is entrenching Israel’s occupation."
+      "lang": "zh",
+      "published": "2026-12-23T14:07:00+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMilANBVV95cUxOUmVBc2o4NXBId1VxN200NWRKWURGVTl3akcwWEJTeGpwWHRheTVKT2pNMkZlQkt0WmhlSVF1RURxSFdXQkpjX3ZlamMwTGtZUmJ6VUVLdnpabnZzcTVTeW92THNUcEcwNUtwaC11RF9sM2lkNThvTjlPWGdXMldLcUZwdm5FalBZQ0pJN2NpdDVqSU83R0poTm9EZTc1Z2hYMGN5ZXNTblZaZDk3LVpPWmdrZX"
     },
     {
       "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
@@ -467,58 +899,13 @@
       "summary": "J&amp;J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma."
     },
     {
-      "title": "French students from Jewish schools ‘volunteered at Israeli bases’",
-      "link": "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T13:47:47+00:00",
-      "summary": "France has launched an inquiry after reports say Jewish students helped Israeli soldiers on active duty."
-    },
-    {
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T13:37:26+00:00",
-      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
-    },
-    {
-      "title": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T13:27:48+00:00",
-      "summary": "Beirut is gripped by mounting unrest, with roadblocks, burning tires and escalating political tensions"
-    },
-    {
-      "title": "研華證實遭受網路攻擊 公司急發重訊：已停用相關帳號、清除惡意程式 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxPWlZDZHJzbUR5LXJXODkzeng2cUd1aEJtN3l0dDlISkFyeC1rekRIaDRhbk1qXzNSZTg1MUtvR3M5dGMzZXlfSVAxM2RpMzFGUFNpMjhPVGMxczFaVXFLOG1QelJjM1FTbWZWMnFtVjJ0M0hERkxpQTU1VS1aSTByb3NSTXZSM0hVMXgtaURjRDlXbmEyV1REcFBOdm1XV3Jnai1laU9vNnpvSnJROFVTOHlpM2N2Ri1wcnFLMldhT2M4UnlzTnJJYXdqRVBWQnltbkN6UWVfTTM0bEE5VkVrcjRyQXNGVHY1Z0NILTdSMVlXaU9haDc4RnMzVG5xWFdKOFBxcFZjR3A0akZBeXhjRVBReGtlUXBUWl9fUkJvUDZOU29rU2w2NWV6ZlVYOW9MaHhKVnMwQUtKQ3pIeVZpall3SGJVSkpxSnJzYm50cFIxSzlPNUstcUhBSi04bFM2QjhCR2tORTJ3UXpoOElrbFRLZmpLSjI2UEwwSTFYQW1SeGQwRGxBY1h0dENidlZpbHprX29NQzlRcmhOOUpNd0pqNW1SSWVkMTk0cDFZcUhkUzFtdEdYVmJQUjM4cUxoXzBrRlJFS0JvNVZ4ei1hbg?oc=5",
+      "title": "ETF換股賣壓源源不絕！「這2檔」又遭三大法人出清3萬張 轉頭再砍永豐金8660張 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQcXhqVmZFenJHWnFtNHhBd3dKWDBHemlwWWdoclZ0YVByLXZ0cTl1cGc2ektkd3RzcGhJOFhTOTgtWUFuZnl6TGJSbUVvMFdEZTZ1dzQyWUYydGtRNjJna2FtZ1RsTlc4ZDhUR04zNUJfVURLU25QckVDeWJTVUR1dktNZDNxZ2JvY0FoWmFHT1MzTmwzOWJQSnpOcHpZVm92YkNKWHo3NF8yZ1ZfTG5zbmlZZV9VaU9FVVd3cm1RQ2JDSGY1MFdZdVZseFg3OFFfbXMzVl9kYVpYZXo5bDFPMUp2aVk4N0JKa3ZUa3ZDMUZwUkRFby1OZEJMS3ZFLVl2V0VKMG51MWRiaS02Mmp3WVFzT3VXdjBOZW5ZU01lVm1Eak9XSjdpSW9qYXh6ODFQOFlSekpraVJZV3NpT2czVFg0TjV1S2phZ01NNUVYMHRUNU9sOGJVWV9jSVQyZjJmTzhsa2twS2dONUlFSVl0Sm1LWXAyZnBZZ3lIcjZqYy1PQ0tDS3F1cmJIY1o5dmtTNlJwa0MzMGIxWTJtTGUxZDdlcWdLUEhsVmhTdlhpX1I0TV8zNHNsbFBENA?oc=5",
       "source": "Google 新聞・財經",
       "category": "財經",
       "lang": "zh",
-      "published": "2026-12-23T13:21:53+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMi0ANBVV95cUxPWlZDZHJzbUR5LXJXODkzeng2cUd1aEJtN3l0dDlISkFyeC1rekRIaDRhbk1qXzNSZTg1MUtvR3M5dGMzZXlfSVAxM2RpMzFGUFNpMjhPVGMxczFaVXFLOG1QelJjM1FTbWZWMnFtVjJ0M0hERkxpQTU1VS1aSTByb3NSTXZSM0hVMXgtaURjRDlXbmEyV1REcFBOdm1XV3Jnai1laU9vNnpvSnJROFVTOHlpM2"
-    },
-    {
-      "title": "Kenya’s all-female biker group raise road safety awareness",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/kenyas-all-female-biker-group-raise-road-safety-awareness?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T13:21:50+00:00",
-      "summary": "An all-female biker group in Kenya is challenging stereotypes that only men enjoy motorcycles."
-    },
-    {
-      "title": "Jake Paul and his titanium jaw ready for boxing return",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jake-paul-and-his-titanium-jaw-ready-for-boxing-return?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T13:19:08+00:00",
-      "summary": "Jake Paul has said he will quit boxing if he loses Thursday’s fight against Cedric Doumbe of France."
+      "published": "2026-12-23T13:30:00+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiuwNBVV95cUxQcXhqVmZFenJHWnFtNHhBd3dKWDBHemlwWWdoclZ0YVByLXZ0cTl1cGc2ektkd3RzcGhJOFhTOTgtWUFuZnl6TGJSbUVvMFdEZTZ1dzQyWUYydGtRNjJna2FtZ1RsTlc4ZDhUR04zNUJfVURLU25QckVDeWJTVUR1dktNZDNxZ2JvY0FoWmFHT1MzTmwzOWJQSnpOcHpZVm92YkNKWHo3NF8yZ1ZfTG5zbmlZZV"
     },
     {
       "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
@@ -530,76 +917,13 @@
       "summary": "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office."
     },
     {
-      "title": "Cooper Flagg leads Mavericks past Warriors as Stephen Curry misses out",
-      "link": "https://www.aljazeera.com/sports/2026/12/23/cooper-flagg-leads-mavericks-past-warriors-as-stephen-curry-misses-out?traffic_source=rss",
-      "source": "Al Jazeera",
+      "title": "《戰鬥裝甲Xabungle》「HG 1/144 渥克凱利亞」開放預購 高可動重現分離變形結構！ - 玩具人 TOY PEOPLE",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxVGhFcml3NnJLRnRNSXoxWDU1UEtsUnNQTzJhR0dUN0FaUkRHRm5zOVphbW50dklGSHJMdE52cjc0SlFISWZGMWRuZU0?oc=5",
+      "source": "Google 新聞・國際",
       "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T13:10:46+00:00",
-      "summary": "Veterans Stephen Curry, Draymond Green, Al Horford all rest for Warriors as Cooper Flagg nets 29 points for Mavericks."
-    },
-    {
-      "title": "Japan’s Akira Santillan given record seven-year tennis doping ban",
-      "link": "https://www.aljazeera.com/sports/2026/12/23/japans-akira-santillan-given-record-seven-year-tennis-doping-ban?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T13:10:37+00:00",
-      "summary": "The ban expires in December 2033 and is the largest suspension given by the ITIA for anti-doping violations."
-    },
-    {
-      "title": "輝達發功 台指期夜盤上半場一掃陰霾 - udn",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZQTJ3eHBpQmg2bDVJNmVDR2ZPTFRPUDBvTkFwX1BTY0tISHE3RGI4aXJpTl9PWGdYOExzWGJVUXkzWktuX1dpMnZVU2NzNFNr0gFWQVVfeXFMTXRoT2tZVGNBejdVb05kUGlvNk5mMDJpMEMyT3ZjMmF4cDJ2U2ZBZVpObFRhRVVfSkcxV0dNMHd1MllHYkV5Vm9zX2k2Y1hyN3UxTTBSZFE?oc=5",
-      "source": "Google 新聞・財經",
-      "category": "財經",
       "lang": "zh",
-      "published": "2026-12-23T13:04:26+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZQTJ3eHBpQmg2bDVJNmVDR2ZPTFRPUDBvTkFwX1BTY0tISHE3RGI4aXJpTl9PWGdYOExzWGJVUXkzWktuX1dpMnZVU2NzNFNr0gFWQVVfeXFMTXRoT2tZVGNBejdVb05kUGlvNk5mMDJpMEMyT3ZjMmF4cDJ2U2ZBZVpObFRhRVVfSkcxV0dNMHd1MllHYkV5Vm9zX2k2Y1hyN3UxTTBSZFE?oc=5\" target=\""
-    },
-    {
-      "title": "客戶急單湧出！三大法人撒23億押寶這「電信寬頻設備廠」 買氣引爆股價6天飆4成 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxQN2wtSnRmajlLR05tb1g5cVJCaktjeEFxZVA4bVUtbkRIeGVfN2JsQmF0eFhuYXh1Nkl3cGJaQXVnQWp4T1kteTdYVTAwMkxhWGNXaEFMUDlkLW1LMGlBSzlMT3dJdHowVG5GTEFhY3h4UnVDdHZMYlVGalJNdEppSmJaWk5iVWxxTDlqUnFER0hsRUprX280VFltWUFxZ1Jlc3lUWUhaR0lOck1yTm1uV0kwak9PdkFocm16bjZGX1Bxc2xjMlRlYmlQLVhhemNzOTJoUDREUGswSk9DaHQ3TkpXOEh2aExFeTZzSi1VN1JOVUJpbnlWeWc4eGpOM1dwWndNdnpvQTVtdmRyd3VRS09jeHFfX2ZtazBBdEYxVHotc1dLODBaai1QQVFMNE1paEY0b0ZMVXBNdVNFakUxZ1FOMkV3QXR5ZU1QQ3ZpNDBnb05FQVljWHhBNFBfT3lZczBmUmpBLUREWkYwVVhxblVEbnpES1lZRkVueDI0bW16YlBRUDk2UEVTdlBmOTFBRWo1ZG42VTl5WlQ5Q2E1cGJRM0FVODNhcjNUOXppZUVLWDV2QkxlcEdCTGxfWHhqQ3dNRVhfRFdHc09Pb1VjemtEc1Bub0RR?oc=5",
-      "source": "Google 新聞・財經",
-      "category": "財經",
-      "lang": "zh",
-      "published": "2026-12-23T13:00:00+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMi2ANBVV95cUxQN2wtSnRmajlLR05tb1g5cVJCaktjeEFxZVA4bVUtbkRIeGVfN2JsQmF0eFhuYXh1Nkl3cGJaQXVnQWp4T1kteTdYVTAwMkxhWGNXaEFMUDlkLW1LMGlBSzlMT3dJdHowVG5GTEFhY3h4UnVDdHZMYlVGalJNdEppSmJaWk5iVWxxTDlqUnFER0hsRUprX280VFltWUFxZ1Jlc3lUWUhaR0lOck1yTm1uV0kwak"
-    },
-    {
-      "title": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
-      "link": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T12:58:12+00:00",
-      "summary": "Prime Minister Shah honours the fallen soldiers at Kathmandu airport, draping national flags over their coffins."
-    },
-    {
-      "title": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
-      "link": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T12:55:20+00:00",
-      "summary": "Analysts say new Israeli prime minister set for predecessor&#039;s policy continuity, with likely exception of Syria."
-    },
-    {
-      "title": "Israeli forces intensify occupied West Bank raids, arrest dozens",
-      "link": "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T12:42:18+00:00",
-      "summary": "Palestinian Prisoners Club says the arrest campaign targeted released prisoners and other citizens."
-    },
-    {
-      "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
-      "link": "https://www.cnbc.com/2026/12/23/clint-eastwood-dies-at-96-hollywood-actor.html",
-      "source": "CNBC",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-23T12:36:35+00:00",
-      "summary": "Clint Eastwood, who portrayed characters such as Dirty Harry and \"The Man with No Name\" before becoming an Oscar-winning director, has died at the age of 96."
+      "published": "2026-12-23T12:40:18+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxVGhFcml3NnJLRnRNSXoxWDU1UEtsUnNQTzJhR0dUN0FaUkRHRm5zOVphbW50dklGSHJMdE52cjc0SlFISWZGMWRuZU0?oc=5\" target=\"_blank\">《戰鬥裝甲Xabungle》「HG 1/144 渥克凱利亞」開放預購 高可動重現分離變形結構！</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">玩具人 TOY PEOPLE</font></li><li><"
     },
     {
       "title": "Anthropic's internal AI agents could cheat safety controls, report says",
@@ -618,6 +942,15 @@
       "lang": "en",
       "published": "2026-12-23T12:36:17+00:00",
       "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
+    },
+    {
+      "title": "大陸明目張膽走私輝達晶片 細節藏在兩岸證交所文件裡 - 中時新聞網",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PMTlmTC11UXVZRjVaYThva0FJUUJrM1dENkp0UDItZlRoYThzNmhlbURSVVZPT1IyYk0xVTBxa3hjQW1ySXZobWgzbWdZbmIxZ1duUkxFWTlOb0c5Rl9BckdISEg5ekc0SmFhWlN3?oc=5",
+      "source": "Google 新聞・財經",
+      "category": "財經",
+      "lang": "zh",
+      "published": "2026-12-23T12:14:41+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1PMTlmTC11UXVZRjVaYThva0FJUUJrM1dENkp0UDItZlRoYThzNmhlbURSVVZPT1IyYk0xVTBxa3hjQW1ySXZobWgzbWdZbmIxZ1duUkxFWTlOb0c5Rl9BckdISEg5ekc0SmFhWlN3?oc=5\" target=\"_blank\">大陸明目張膽走私輝達晶片 細節藏在兩岸證交所文件裡</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中時新聞網</f"
     },
     {
       "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
@@ -638,24 +971,6 @@
       "summary": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for."
     },
     {
-      "title": "Why sale of US Red Cross building to Trump foundation prompted backlash",
-      "link": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T11:45:11+00:00",
-      "summary": "The government says the $25m deal is a cost-saving measure but critics question the sale to a private foundation."
-    },
-    {
-      "title": "日本年末出遊小心了！10年一遇警報級大雪恐來襲 7大區域拉警報 - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQclg3ZTFCTlhkXzJXX2k2dzJzQ3MwNS1CeEFfYlZaRW5BbG1qYmdNdFhZdHoxaXNfZEFDQzVMLTRYM3hVdUt4dFU1bF8tR0xhY212c0tYZ1Z4LUlzZm9ZNWt3b01aWW93UXB4WFlBTVotVjJZVnFDWnoydHZwSU1SdnBvUEFSVm1GRm8zZmMwd1BRM3pFa2t4bUpfUVJyRi1waTJnOFN5dV84Z3dFRzlkbFIwaFZFN3R4RG1tcmhwOVMxb2pLdEFtMnJJa1FVVjlHb0FkRlhZOURPWmdQX0hJRlhTV0s2Sl9tcm9BdnA2eURNSDlkTEczdWdGeWw5STJncEM1by1GX1NsWjN0cjV2YWRJTUtWdXhBbi1zOHg5REh2Y2Zqa1ViMUhlS0FIclJTY3NzbklLc21XZGkxcGJMalNjMjM1ekFXdklGNG1pdkxTNXlNaEdTczh5RWM1TGw0LWRjX2ctaFh5NnJOLTdUb1pyTTVrZU1UaEJGRVVWVERMOHpuYmJj?oc=5",
-      "source": "Google 新聞・國際",
-      "category": "國際",
-      "lang": "zh",
-      "published": "2026-12-23T11:44:00+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMihwNBVV95cUxQclg3ZTFCTlhkXzJXX2k2dzJzQ3MwNS1CeEFfYlZaRW5BbG1qYmdNdFhZdHoxaXNfZEFDQzVMLTRYM3hVdUt4dFU1bF8tR0xhY212c0tYZ1Z4LUlzZm9ZNWt3b01aWW93UXB4WFlBTVotVjJZVnFDWnoydHZwSU1SdnBvUEFSVm1GRm8zZmMwd1BRM3pFa2t4bUpfUVJyRi1waTJnOFN5dV84Z3dFRzlkbFIwaF"
-    },
-    {
       "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
       "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -663,15 +978,6 @@
       "lang": "en",
       "published": "2026-12-23T11:09:01+00:00",
       "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection."
-    },
-    {
-      "title": "全家曾苦勸別出門…24歲男師郵輪度假竟猝逝 母悲痛：他是很棒的人 - udn",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1EbWU2ZHJaNGFHNlZacXpDbTYzM0FDbTB5ZkNXa3I3SEFWMUwwTHNrQUJGLXBnZ2xXcnFESm9ScGFkSGdnckJmZDJqaW9xWTF30gFWQVVfeXFMTWowVnAtenc0UE5VQkRYLU8xQ2oyajlnWlprSHBYQXUwalQ4OUR5OFRNc2I0MUw1QlJiNmJFa1BsOG5rYjliaDVIbnhpWkpyb0U4M3F0Wmc?oc=5",
-      "source": "Google 新聞・國際",
-      "category": "國際",
-      "lang": "zh",
-      "published": "2026-12-23T11:03:45+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1EbWU2ZHJaNGFHNlZacXpDbTYzM0FDbTB5ZkNXa3I3SEFWMUwwTHNrQUJGLXBnZ2xXcnFESm9ScGFkSGdnckJmZDJqaW9xWTF30gFWQVVfeXFMTWowVnAtenc0UE5VQkRYLU8xQ2oyajlnWlprSHBYQXUwalQ4OUR5OFRNc2I0MUw1QlJiNmJFa1BsOG5rYjliaDVIbnhpWkpyb0U4M3F0Wmc?oc=5\" target=\"_blank\">"
     },
     {
       "title": "Trump confirms deal to sell historic property near White House to his library foundation",
@@ -683,15 +989,6 @@
       "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law."
     },
     {
-      "title": "名古屋市中心驚傳催淚噴霧襲擊！男女尖叫聲劃破靜巷 3人遭波及緊急送醫 - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMiywNBVV95cUxNRWdQZFlMMGNoZllsdjFTdVJrQ3dKQWlkQzc0alFfWE1NNXNTbGhpQnZLdHBGTi1pUVFQN1ZGanlYS0Znc0V3ZTdZa01NWjVFd00yMGV2VWZxVnVaaHVhcnFodkZEWElGa082SlFQVFU0MXVhd05idFFHNUUyMEU0MTdYVFJnUjRDWVozOWp1dnN5Y3B0US1qSnk0T2tSZmVVSVVtaHlydE1FenhDa3JyR0ZvQkZGd2ZiQjU0aU9tUTdleHJqZF9Ub2szQmpxT3RVa0N4SmprZzRsSHBILVlNaW5lRVpNZFFacEtPc3g2TmszRFNqQ0g4RC1KWG9GX0JnTVpZQzQ2OWFwaHVSVXJNMEVjeDhBSktaU3RZQ3pabVRRRlpLSlZ2eXZkamVEVGIwdVpwekFzR3RSd1RmVHBwYkxzYnNJUVNaem1FOV9sVlc3eUxwYlRtaURqVG1TaW1fNS1QS25RUGp3T2V6OVFmYm1GR0dSSjk5QkRVaDFiZW9BWkhYNVplRy12aXlvay02ZWsyQnVUd0I2V2RZUTZjWGU2RFh1dUpkYnkzak9STDBwOFM1RjlQenNCZG16aFNOeEpsbEdpem5fMmc?oc=5",
-      "source": "Google 新聞・國際",
-      "category": "國際",
-      "lang": "zh",
-      "published": "2026-12-23T10:40:00+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiywNBVV95cUxNRWdQZFlMMGNoZllsdjFTdVJrQ3dKQWlkQzc0alFfWE1NNXNTbGhpQnZLdHBGTi1pUVFQN1ZGanlYS0Znc0V3ZTdZa01NWjVFd00yMGV2VWZxVnVaaHVhcnFodkZEWElGa082SlFQVFU0MXVhd05idFFHNUUyMEU0MTdYVFJnUjRDWVozOWp1dnN5Y3B0US1qSnk0T2tSZmVVSVVtaHlydE1FenhDa3JyR0ZvQk"
-    },
-    {
       "title": "Dozens killed in second deadly mudslide in Peru in a week",
       "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -701,22 +998,13 @@
       "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon."
     },
     {
-      "title": "美升級晶片管制 傳中國正考慮全面禁運稀土進行反制 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsZ3RFU1lKS3YxU01VaHRpdi1ESkVvYjlqUllDdlpObi1oSThEMHlJdS1Sd2dpVDhFSEJHUTVmbnZMT2FjWDFScW5PWQ?oc=5",
-      "source": "Google 新聞・財經",
-      "category": "財經",
+      "title": "未經許可出口鎵中國大陸重罰兩家日資企業- 國際 - 中時新聞網",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84TVFlWWJpajF3djVrUDdCWXRoV1M2aDN6akx3RVFlUUVGZGxnRWNEUUViZjBIZVJyYmE0M19pWFA3azdVUnVqeW5SWUo4bUp2UTZYSWs3VjR4QmctS0tmWDlwY1pXOFBiTE9BTFVR?oc=5",
+      "source": "Google 新聞・國際",
+      "category": "國際",
       "lang": "zh",
-      "published": "2026-12-23T10:16:07+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsZ3RFU1lKS3YxU01VaHRpdi1ESkVvYjlqUllDdlpObi1oSThEMHlJdS1Sd2dpVDhFSEJHUTVmbnZMT2FjWDFScW5PWQ?oc=5\" target=\"_blank\">美升級晶片管制 傳中國正考慮全面禁運稀土進行反制</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">鉅亨網</font></li><li><a href=\"https://news.google.com/rss"
-    },
-    {
-      "title": "燿華11月轉盈；明年聚焦低軌衛星及AI商機 - 頭條新聞 - 新聞 - MoneyDJ理財網",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZGk5OUZLd0RPWFJ0SnFLTGRXWWExZ2ZBeG94aTlhS1M5RmMzam5VQlhHWE9uZndZRUc5T1RaTE1melVzLWowcWJaREFLdDhDbWx2ZjBCaVdzeTVrc1dvUkRvdXVGMmU3RlQ1V2ZyRUNJUTJnOGZWQ2RhVW9kU2gyT2tmWlN4TjFVRVZEcXFvR1dwQQ?oc=5",
-      "source": "Google 新聞・財經",
-      "category": "財經",
-      "lang": "zh",
-      "published": "2026-12-23T10:03:00+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOZGk5OUZLd0RPWFJ0SnFLTGRXWWExZ2ZBeG94aTlhS1M5RmMzam5VQlhHWE9uZndZRUc5T1RaTE1melVzLWowcWJaREFLdDhDbWx2ZjBCaVdzeTVrc1dvUkRvdXVGMmU3RlQ1V2ZyRUNJUTJnOGZWQ2RhVW9kU2gyT2tmWlN4TjFVRVZEcXFvR1dwQQ?oc=5\" target=\"_blank\">燿華11月轉盈；明年聚焦低軌衛星及AI商機"
+      "published": "2026-12-23T10:03:48+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE84TVFlWWJpajF3djVrUDdCWXRoV1M2aDN6akx3RVFlUUVGZGxnRWNEUUViZjBIZVJyYmE0M19pWFA3azdVUnVqeW5SWUo4bUp2UTZYSWs3VjR4QmctS0tmWDlwY1pXOFBiTE9BTFVR?oc=5\" target=\"_blank\">未經許可出口鎵中國大陸重罰兩家日資企業- 國際</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中時新聞網</fon"
     },
     {
       "title": "Why new US chip controls will be all but impossible to enforce",
@@ -728,24 +1016,6 @@
       "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China."
     },
     {
-      "title": "2027年股票買什麼？外媒精選10檔值得買進 台積電、博通都上榜 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3aDNwbVdKbUpMWEo3S0xIQ2ZwTS1SSXRDcHFkRHlBQWtTQmFuN1dKdm1Yd21va3VzVERfaW42QU1xZzVtcHBXaVBWOFdidjM2ZG15Sm9Wb09QM1d5bDhr0gFkQVVfeXFMT2xETWx5ZGlYeThGMzFXbHVucTJQajFkR1ctQ3JqTUFSV0ZoaC1NM0FJaEdvdlJibHQ3R1Ewc1hudGE1WlVET3VocVdHdmlUTW9UVks3S05JT3VPZGpvREFxajExYg?oc=5",
-      "source": "Google 新聞・財經",
-      "category": "財經",
-      "lang": "zh",
-      "published": "2026-12-23T09:48:07+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3aDNwbVdKbUpMWEo3S0xIQ2ZwTS1SSXRDcHFkRHlBQWtTQmFuN1dKdm1Yd21va3VzVERfaW42QU1xZzVtcHBXaVBWOFdidjM2ZG15Sm9Wb09QM1d5bDhr0gFkQVVfeXFMT2xETWx5ZGlYeThGMzFXbHVucTJQajFkR1ctQ3JqTUFSV0ZoaC1NM0FJaEdvdlJibHQ3R1Ewc1hudGE1WlVET3VocVdHdmlUTW9UVk"
-    },
-    {
-      "title": "中國嗆中華民國1949年已被取代 陸委會：不存在取代或繼承關係 - 自由時報",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6RDZHaXREc2ZkU24zX3cwQ01sbjdCWFVoUGNZWDIwX1BTUTVLUTVhbXdFOWVnN1lPV1A0WTBxam9TSjFqTXk2bTBDNm1SZjZsNXZUX1RjTERWRTRaOGZtV1ZvXzJlYjA5bmfSAW9BVV95cUxPWlIxTE85THI5VUZ5MFNsV0o0N2toUDFGUTRQZEFHOXlod1c4ekthcFJrNmVJX05MaVZrZEE3TjhueWhCT1E2ME1uSHVyczloU0s3MDhLZ2QxUjg0U3pTTTg0S1paNFdKY3UtRVhFcGc?oc=5",
-      "source": "Google 新聞・國際",
-      "category": "國際",
-      "lang": "zh",
-      "published": "2026-12-23T09:43:43+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFB6RDZHaXREc2ZkU24zX3cwQ01sbjdCWFVoUGNZWDIwX1BTUTVLUTVhbXdFOWVnN1lPV1A0WTBxam9TSjFqTXk2bTBDNm1SZjZsNXZUX1RjTERWRTRaOGZtV1ZvXzJlYjA5bmfSAW9BVV95cUxPWlIxTE85THI5VUZ5MFNsV0o0N2toUDFGUTRQZEFHOXlod1c4ekthcFJrNmVJX05MaVZrZEE3TjhueWhCT1E2ME"
-    },
-    {
       "title": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
       "link": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
       "source": "NPR World",
@@ -753,6 +1023,24 @@
       "lang": "en",
       "published": "2026-12-23T09:41:29+00:00",
       "summary": "NPR's Leila Fadel speaks with Daniel Shapiro, former U.S. ambassador to Israel, about Tuesday's meeting between President Trump and new Israeli Prime Minister Gadi Eisenkot in Mar-a-Lago."
+    },
+    {
+      "title": "Did your holiday flight get delayed or canceled? Here's what to do first",
+      "link": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
+      "source": "NPR World",
+      "category": "國際",
+      "lang": "en",
+      "published": "2026-12-23T09:40:59+00:00",
+      "summary": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions."
+    },
+    {
+      "title": "台股跌1,396點、外資卻買超103億元 籌碼背離原因找到了 - UDN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3SmZUZDFjYUhMRDNIZ3VZbUVIU1pGallzRFd6NnNtTU5oN0xYSl9RSXppRWh4Qm91THdSWEVQaXlITDQ4WlFGWmJfbDRiS0RW0gFWQVVfeXFMUHJxS0F3Wkx5RFI3X29COEVNQ1RYRF9jTDExNUZLVzBUZ1pRQjlaSnRDWlZfVVhKb3dFeTN4bWdrczZGOTNYeGR3YjNKRUxyNHNQN05rYUE?oc=5",
+      "source": "Google 新聞・財經",
+      "category": "財經",
+      "lang": "zh",
+      "published": "2026-12-23T09:31:28+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3SmZUZDFjYUhMRDNIZ3VZbUVIU1pGallzRFd6NnNtTU5oN0xYSl9RSXppRWh4Qm91THdSWEVQaXlITDQ4WlFGWmJfbDRiS0RW0gFWQVVfeXFMUHJxS0F3Wkx5RFI3X29COEVNQ1RYRF9jTDExNUZLVzBUZ1pRQjlaSnRDWlZfVVhKb3dFeTN4bWdrczZGOTNYeGR3YjNKRUxyNHNQN05rYUE?oc=5\" target=\""
     },
     {
       "title": "克林特·伊斯特伍德：從「無名客」到美國影壇巨擘",
@@ -773,33 +1061,6 @@
       "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMigANBVV95cUxPX1ZVRXRwdlpyd3lvU0pmcUpqLUdrcGwtXzJXcDNURzJhN3FpTVIzc0RhRXBTN2NBMHV4LUxYekJUQ0o5R19Ka1FXWGZocGxnam9fdktydzAwY3VDRGFmdF9hcGFCSThsQmVha3JTVlhubXJPWWR2Yk9iMXNwbjAwV25kMzFFRDJ5Tjg3VTVKa0F6SkZoZGRsRlNobHNMbUd4N3JubXZFSjl5UHBNUDFIRWRVdH"
     },
     {
-      "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-      "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-      "source": "CNBC",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-23T08:46:15+00:00",
-      "summary": "The chip giant has been given the nickname the \"central bank of AI.\""
-    },
-    {
-      "title": "台股暴跌1396點！聯電只排第2外資賣超第1是「它」4天狠砍9.89萬張 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WM1lGRTJYMkNBWGRiTnVCQ0E3bFZ2cGt2ZlVtQmR1Q1BFeWJFbTBHWnczdmNZWkw5aGg4ZDdWNFd0Ql9oQy1UeUFXVnRjOG1vTXM4YXM4d1pJY0FhNlBB0gFkQVVfeXFMTlhkU19odjVwX0NXNFVnQ3NPcnpLQzFOQ0hDUUR2MVpOdHI2R1BZd1FJdHRuTFB3SGlRdl9LUHVGQnkwVXY2bnJINGRhbGVFQTdlOEtWd1NLd1VaZEpUSXZRNFgtWQ?oc=5",
-      "source": "Google 新聞・財經",
-      "category": "財經",
-      "lang": "zh",
-      "published": "2026-12-23T08:44:19+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WM1lGRTJYMkNBWGRiTnVCQ0E3bFZ2cGt2ZlVtQmR1Q1BFeWJFbTBHWnczdmNZWkw5aGg4ZDdWNFd0Ql9oQy1UeUFXVnRjOG1vTXM4YXM4d1pJY0FhNlBB0gFkQVVfeXFMTlhkU19odjVwX0NXNFVnQ3NPcnpLQzFOQ0hDUUR2MVpOdHI2R1BZd1FJdHRuTFB3SGlRdl9LUHVGQnkwVXY2bnJINGRhbGVFQTdlOE"
-    },
-    {
-      "title": "盲眼龍婆預言2027不平靜！普丁恐下台、金價暴跌 台灣再遭點名 - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQWlIyUHpEOWNRVXdhYUJnci1TNDZxSkZBQ0ozNUZMbjd6djNUUkxFX1ZfcVVwSFpjWE5Yblc5R0hwUlVCeGdQcVpadnh0cnJiclpickJNdko4ZUQ5ZnJrMHVlRWtFcE5WZklTN0pObW84VlhvTG9QaDJFa1RMTnJyalh4NGMxZ0k2Wm9rMVFBTVM1S0htcTdyeUhvMzlpSXJpN0tjcGMxUXpMYkVEM2FLdXpTVlU1WWhvaW5GUi10ZWVNNG03ZzBGa2RJNEozTGxIZVozLU9WeVNZU2Vwa3JSdG91ZTNqZExJV1BhcjloeC16Q3BiSGpzQkhxdjUwZ29GWjNsVU5YTUlGM0ctSmRodFQ0MWQ3QVZVMkFvWVZ0LXNXcnlIM3FJZUEzdFFfa1ZvTnJRNks2QTJXUnFWRUZ5b1RHVl9FWXdJRmhoaGR3NkREZExKTnJVa3hrQjBNblg4eGlZOEFXSGs3ZEU2b0lkenlGVmRzV1JxeG1lVg?oc=5",
-      "source": "Google 新聞・國際",
-      "category": "國際",
-      "lang": "zh",
-      "published": "2026-12-23T08:24:36+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMi_AJBVV95cUxQWlIyUHpEOWNRVXdhYUJnci1TNDZxSkZBQ0ozNUZMbjd6djNUUkxFX1ZfcVVwSFpjWE5Yblc5R0hwUlVCeGdQcVpadnh0cnJiclpickJNdko4ZUQ5ZnJrMHVlRWtFcE5WZklTN0pObW84VlhvTG9QaDJFa1RMTnJyalh4NGMxZ0k2Wm9rMVFBTVM1S0htcTdyeUhvMzlpSXJpN0tjcGMxUXpMYkVEM2FLdXpTVl"
-    },
-    {
       "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
       "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -816,15 +1077,6 @@
       "lang": "en",
       "published": "2026-12-23T08:03:46+00:00",
       "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution."
-    },
-    {
-      "title": "每逢寒暑假就幫忙帶外孫！68歲阿嬤今年拒請假 女兒一句話「心好酸」 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rTmdmcXVsc2FsVmY5eWZ2OTZySlZZRjZGbng4NzFCcXNxQ3ZwVV8wcXVfWFdoX1Qzb1lGakRtb1hud3h0aFpqcktPYTVzSkc0TWUwUzBYU3JsVHFtUjk40gFkQVVfeXFMUEVTRlRvUUsxOU1tN24yVTYwWEZEQUI3SUM2RnkyUUlINGYtcnZpNXg5TTJNSTJ6UGllcVktODRRbzlrV19CbGhLNXB4aFIwS0Iwekt3RndURFd2TG1GYm8xRWpJdg?oc=5",
-      "source": "Google 新聞・國際",
-      "category": "國際",
-      "lang": "zh",
-      "published": "2026-12-23T06:34:12+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rTmdmcXVsc2FsVmY5eWZ2OTZySlZZRjZGbng4NzFCcXNxQ3ZwVV8wcXVfWFdoX1Qzb1lGakRtb1hud3h0aFpqcktPYTVzSkc0TWUwUzBYU3JsVHFtUjk40gFkQVVfeXFMUEVTRlRvUUsxOU1tN24yVTYwWEZEQUI3SUM2RnkyUUlINGYtcnZpNXg5TTJNSTJ6UGllcVktODRRbzlrV19CbGhLNXB4aFIwS0Iwek"
     },
     {
       "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
@@ -863,6 +1115,15 @@
       "summary": "加拿大新公布的網路攻擊應變指引，引發各界討論如何做好準備，以應對可能利用人工智慧（AI）發動的網路攻擊。"
     },
     {
+      "title": "Japan’s megabanks are betting billions on India’s credit boom",
+      "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "source": "CNBC",
+      "category": "財經",
+      "lang": "en",
+      "published": "2026-12-23T05:07:39+00:00",
+      "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market."
+    },
+    {
       "title": "馬拉多納醫療團隊六名成員被裁定為其死亡負刑事責任",
       "link": "https://www.bbc.com/zhongwen/articles/c6vggwj28vrro/trad?at_medium=RSS&at_campaign=rss",
       "source": "BBC 中文",
@@ -881,49 +1142,22 @@
       "summary": "黎智英的家人曾多次警告，他在獄中服刑期間健康狀況不斷惡化。"
     },
     {
-      "title": "黃仁勳回任後首度專訪6大重點 談輝達接班與晶片「只租不賣」 - 中央社 CNA",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mLWJOdHc1RWZBaTRzaVFILXhFSHpBM3Z2WXpkdDJZWFBGVGlIN1ZsMmt6QTZVU2xJQV9XejN0NjJTN0UzUXFUODNyU0FEM2liMk9OSG5RN0hiaGFobFp3?oc=5",
-      "source": "Google 新聞・財經",
+      "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+      "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+      "source": "CNBC",
       "category": "財經",
-      "lang": "zh",
-      "published": "2026-12-23T04:36:00+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mLWJOdHc1RWZBaTRzaVFILXhFSHpBM3Z2WXpkdDJZWFBGVGlIN1ZsMmt6QTZVU2xJQV9XejN0NjJTN0UzUXFUODNyU0FEM2liMk9OSG5RN0hiaGFobFp3?oc=5\" target=\"_blank\">黃仁勳回任後首度專訪6大重點 談輝達接班與晶片「只租不賣」</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中央社 CNA</font></li><li><"
+      "lang": "en",
+      "published": "2026-12-23T04:45:19+00:00",
+      "summary": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong."
     },
     {
-      "title": "羊年生肖紀念套幣2450元開賣！預購時間、抽籤方式一次看 - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNWWtOUE5jTUtZZ0lwVjV6cWxreFJJNGhMOWgxczhVNFhybUdRNzlKVnJueEQzcFhFVW9VV2d2Y3U0M0EzUjZUQ0ZRQXExRVpVTUF3Q0M1cnJVa1pvSHk1LWRXakxPQlJaNGlOSTFRcFdiWkdyTGI2ck1pRUNFVHVTSGVGbWllb1h3S3dUOGN4SmdBODkwSjJmaVpTTTdEVVI4cDk3cFhmUmhQSDl0QTVodFRJdzJENXliNXg2MWNnNkdDTlJhdWFJbjdybmFib1ZMVXk5a2IxVGdLa1owaEstVDdXaTdxTXdNa1k2dVZFR3RiVjhtY3Q3a2dvNE9ZN1ZYd0pVX0pDcjNqcDBuYWx5aEQ4bU1Lb1A3T2JwS0lPRjRZa3lyRTZ3cElXRDFlbFZoUnFsSHJDYXdSdnJWd2pYQjFCckgyTDBzMTMyV0lXZlRONTNDVTJ3UQ?oc=5",
-      "source": "Google 新聞・財經",
-      "category": "財經",
-      "lang": "zh",
-      "published": "2026-12-23T04:34:07+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMi2AJBVV95cUxNWWtOUE5jTUtZZ0lwVjV6cWxreFJJNGhMOWgxczhVNFhybUdRNzlKVnJueEQzcFhFVW9VV2d2Y3U0M0EzUjZUQ0ZRQXExRVpVTUF3Q0M1cnJVa1pvSHk1LWRXakxPQlJaNGlOSTFRcFdiWkdyTGI2ck1pRUNFVHVTSGVGbWllb1h3S3dUOGN4SmdBODkwSjJmaVpTTTdEVVI4cDk3cFhmUmhQSDl0QTVodFRJdz"
-    },
-    {
-      "title": "智邦連吞兩根跌停！市場憂供應鏈出貨受阻，智邦將申訴爭取BIS更正函 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxPamdnbHB6LWt3NktOendnU0tSWlJCS01pbl8tRWZVRnN2bTNuTW45LWp1NG96c2VPekp0QTRmcFhOR2FpWEVybWVNSng3Tlhlem5lM0RucDFpMHpMb2Y0VFZNSWw1bHVuYVdiS3gwNUZJd0ZnN25yTXRhdFBKRjdTUVl6MnBzREN2ZkhyNHloSEFZcC1fREVJcVRaeExQd18xaFdLYzVDWl9IWER1Q0pYNElaSFNLT0lfMEp0SDNZX3gwUm5aeVI4ZUx6TV9yN24tSlNfVXFQTEswZnpyRUZydllUVU5MMkRLYmt0ZjR4VVo4NXRHTTM1Nzk4UUxJN1d0eWtTOUtQU3dyOGk5TGtZcVh2RzFhNmxxdk9sSHNKVW9zV2VZTGNfcmtVdGpDb2x5eUVSWU55dEhVT25mT1NLbXdPLW5oNFJPdmtpdVRvUndHYkFoUldoUmhNa0ZnYlhLRENOb3RReHBJc3JlM3gwV0RtY2VRNXpUSG5jQkhCNkZaWGVzY2ZyN3lhUGZ1V2hQQWExMHhIRFBtZkZmQkkxUG9FaFlfbVZmTFBidzV3N1k1dw?oc=5",
-      "source": "Google 新聞・財經",
-      "category": "財經",
-      "lang": "zh",
-      "published": "2026-12-23T04:19:22+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMisgNBVV95cUxPamdnbHB6LWt3NktOendnU0tSWlJCS01pbl8tRWZVRnN2bTNuTW45LWp1NG96c2VPekp0QTRmcFhOR2FpWEVybWVNSng3Tlhlem5lM0RucDFpMHpMb2Y0VFZNSWw1bHVuYVdiS3gwNUZJd0ZnN25yTXRhdFBKRjdTUVl6MnBzREN2ZkhyNHloSEFZcC1fREVJcVRaeExQd18xaFdLYzVDWl9IWER1Q0pYNElaSF"
-    },
-    {
-      "title": "致死率71%！印度爆立百病毒奪5命 疾管署急發警告：「這2國」別去 - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxQTjdKU0hycXJnX2tZN1MydmhRdUVoRFUyZDlkc0ZNQVBMMFQ1WWg0RWt1dHdUem9tRHhKOWpfTV9mNEJXcTVnY05KS3QwYnpBWmhUSFMtekhuazNidkFNU3ZFQXpzVVVKQ3N5Z1kxN2tpYlN3S3BNLXJHV1F1d1dyYWRaTnNhMGFnU0VzUDk3ODkyVnVvTzAtbTJ2NU9MMkdVM0p6bmJTZmFsUVNnUHRJLUVYblZNVS04b19VUkdXYnJ5QlM5TXpqbUFBbTJsMTBudEVXbll1N3lDVU1CLVN1alduaG9XTnpEMXk2N0RpQ3BlZlRNWmZnNlhSUWROSnZmRldlSVhpTlhmc2hMWF81Y0ZZZkxNeTFxUUkxN0J4N0VKc1FDTmtVMXUzYVExZXpWLU1UcnU0SDIzOGZ1V0hjQmFVQnNCVzRRRkxkTFR5YW9SdGdPZlpUUF95VkpleHdhOEJET0Z6VFd5OUZkUmVETnhB?oc=5",
+      "title": "大陸衛星竟能射飛彈？太空攔截傳超車美國 美軍工大咖驚呼什麼 - 中時新聞網",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JcHBjNDNvTllXOFI1dWl6LTA3LXVzSWthZDJQd0YyZHpkeXpqUlN2czQ2cnpfb3drNmdHN3RtNXZTaWtYa0kyaGQ5bi11QzhtVWFLUktsbzQwU1R4cUNQNU5zdjZVRGVONE5SeDF3?oc=5",
       "source": "Google 新聞・國際",
       "category": "國際",
       "lang": "zh",
-      "published": "2026-12-23T03:54:20+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMi8gJBVV95cUxQTjdKU0hycXJnX2tZN1MydmhRdUVoRFUyZDlkc0ZNQVBMMFQ1WWg0RWt1dHdUem9tRHhKOWpfTV9mNEJXcTVnY05KS3QwYnpBWmhUSFMtekhuazNidkFNU3ZFQXpzVVVKQ3N5Z1kxN2tpYlN3S3BNLXJHV1F1d1dyYWRaTnNhMGFnU0VzUDk3ODkyVnVvTzAtbTJ2NU9MMkdVM0p6bmJTZmFsUVNnUHRJLUVYbl"
-    },
-    {
-      "title": "法說會行情失靈！股王信驊慘跌停 追高者1張蒸發173萬元 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPN2VoYU52Zm8yeUFVZVZ3SnFxMTlzakFzbUw1alExZEh1dG1kOC1PYjJueVlBUm1Ddnc5YUlwRXJSOENfY3kwZzVpbS12dWZTNWlQNDlwX0pjX3I2dzBpR2tvUWgtT3pTX0FsTHZoMVp2VzJ6WTJsWXdKWldyVkVHSXFfal9nN3VBTWNyQk1SWHA4UWVnQzlVU3dTcjlsWkh5WWxJeklZcnV6cWt0Wkt3TWFFd3VTWC1TZ0kxMTBOa2RkUm1hXzVTdjRmajN3d2xPNGxnZkFsQXpDMml5SUdJRUxadHZNdHktdkpuU2V6M2VVMjNuVkcwTU1kT2FCTEJxQ0JKaHE5bWxqUlEwckFhTDYzWXZPbkZtWWRFUkxWUDF4YnhxSWtKT05lUDcyX25sQlBUeW13VzdsTG5RMlpXMEtpNC1OazhYbzNUb0Zod0JTSUsyeTVab0FMTzcyaTZINHR0aFRkcmdBUmZBWXhWMnIzZl83dw?oc=5",
-      "source": "Google 新聞・財經",
-      "category": "財經",
-      "lang": "zh",
-      "published": "2026-12-23T03:34:57+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMi9gJBVV95cUxPN2VoYU52Zm8yeUFVZVZ3SnFxMTlzakFzbUw1alExZEh1dG1kOC1PYjJueVlBUm1Ddnc5YUlwRXJSOENfY3kwZzVpbS12dWZTNWlQNDlwX0pjX3I2dzBpR2tvUWgtT3pTX0FsTHZoMVp2VzJ6WTJsWXdKWldyVkVHSXFfal9nN3VBTWNyQk1SWHA4UWVnQzlVU3dTcjlsWkh5WWxJeklZcnV6cWt0Wkt3TWFFd3"
+      "published": "2026-12-23T04:34:15+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1JcHBjNDNvTllXOFI1dWl6LTA3LXVzSWthZDJQd0YyZHpkeXpqUlN2czQ2cnpfb3drNmdHN3RtNXZTaWtYa0kyaGQ5bi11QzhtVWFLUktsbzQwU1R4cUNQNU5zdjZVRGVONE5SeDF3?oc=5\" target=\"_blank\">大陸衛星竟能射飛彈？太空攔截傳超車美國 美軍工大咖驚呼什麼</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中時新聞"
     },
     {
       "title": "美國通過「史上最強」AI晶片出口管制法案  對中國意味著甚麼？",
@@ -935,16 +1169,7 @@
       "summary": "美國國會通過新一輪晶片出口管制法案，進一步限制中國取得美國先進AI晶片及相關製造設備，並要求美國盟友配合收緊出口限制。北京揚言採取「堅決措施」反制。這可能加劇中美科技角力。"
     },
     {
-      "title": "黎智英傳住院病況不明 港媒爆：在獄中病危送醫 - 自由時報",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85T0ZzV1NvdnNUd2NqUEpvbDFOdWRTN1dsUWlISE1TcUdPRTFpYVNCNHdlNXFxMkVHZWFwWTRVUEIxbzNaclJ4MEZvZS16Z2xWTm9PcHhRVkViRG10SWhfUEw4bVg2UdIBa0FVX3lxTFB0VWI1dEJWVFEyNi13YXdBVGpYLXg5YXpXUENpOWFiekl4VVUwRjlUSElhWWJPQjE5VW4xcU5Kb01GR2VGM09RWFlBV1NBd0Z2akZtMUhlQ1JGRU1wZHlIOUNkR3picHFNWl9N?oc=5",
-      "source": "Google 新聞・國際",
-      "category": "國際",
-      "lang": "zh",
-      "published": "2026-12-23T03:24:13+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE85T0ZzV1NvdnNUd2NqUEpvbDFOdWRTN1dsUWlISE1TcUdPRTFpYVNCNHdlNXFxMkVHZWFwWTRVUEIxbzNaclJ4MEZvZS16Z2xWTm9PcHhRVkViRG10SWhfUEw4bVg2UdIBa0FVX3lxTFB0VWI1dEJWVFEyNi13YXdBVGpYLXg5YXpXUENpOWFiekl4VVUwRjlUSElhWWJPQjE5VW4xcU5Kb01GR2VGM09RWFlBV1"
-    },
-    {
-      "title": "川普會以色列新總理 內唐亞胡上美節目猛批、被譏像瘋狂前任 - udn",
+      "title": "川普會以色列新總理 內唐亞胡上美節目猛批、被譏像瘋狂前任 - UDN",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91UjRFbFFIU240TUs2ZFNRd3RYeUl2VGFmMUFsdFFsandGLVhxR2dvcmw1SUZhdnFlSjlaYUc1Sk1SMjFWZGlSTmI0Sk43QjFL0gFWQVVfeXFMT29DcWwwVkVVd21tRWpOR05rbm9nU093blhXNktSSGhKajRwQWNTVUhxM2U5QmxFRVQtaG9ucEw3RnlJWnhiSTZyT0dWWEFUd29rb3gzREE?oc=5",
       "source": "Google 新聞・國際",
       "category": "國際",
@@ -953,22 +1178,13 @@
       "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE91UjRFbFFIU240TUs2ZFNRd3RYeUl2VGFmMUFsdFFsandGLVhxR2dvcmw1SUZhdnFlSjlaYUc1Sk1SMjFWZGlSTmI0Sk43QjFL0gFWQVVfeXFMT29DcWwwVkVVd21tRWpOR05rbm9nU093blhXNktSSGhKajRwQWNTVUhxM2U5QmxFRVQtaG9ucEw3RnlJWnhiSTZyT0dWWEFUd29rb3gzREE?oc=5\" target=\""
     },
     {
-      "title": "郵局今天起調升存款利率 定存100萬每年可領1.85萬利息 - udn",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBiQ1UwZWNoMXMtSjRaLUJ0eW11cTltWHJWUmphNDkyQWx0d2thc2pSdFlCd01MNFdkRXZFUXpueDYtTlhMa2ZLZDZhNkc0SmR00gFWQVVfeXFMTkFTZUo0em5RLWN6MUNBS05HRlRiQV95c09uNnlUYVc4ck9ITzBST2h2Q2ZDdXJIMVBXMkhRb285bnJObWstcTFHVXJZdTZzdjluZlNtN3c?oc=5",
+      "title": "EPS上看400.54元也不夠！「全球最大BMC大廠」伴世芯-KY、創意殺跌停法人最低目標價曝：2028變數多 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOTjAzcjUtWElLZHZFdHE5Sm9GbmRHUERNUUZIdXZHcXVJazhTUXNxVV9IeTlOTDhFOUlmQWdHR2RkT0JWRjg3ZkVUS0NWdDRwTHdYdzdRd0twbXlHSVZSUlhhMTRtSnVpYjdPeFZudlpVM1NMeG9JamgycGs1YndTMEs0ZFczN0JsdGw5U0JNR0hFZXBCVWdpTnhYN21zVmR6YTZBZ2Q3c0R4ZHlaektiR095dm44SWpFNGcyUnZjSWs0OUdSRzlQMTRsQmhRZ3dlUllwUFRzWEM0YTlWZzVkLXpOMjFLRExvQ3FtQzVqZXZaUGFrbWEzcDhmYmk1Z2V3dnJBNWQ5ekhqaWRMVTlHV1VNaXc1MEVuQ2NpNTdfQThIbjd1NWc?oc=5",
       "source": "Google 新聞・財經",
       "category": "財經",
       "lang": "zh",
-      "published": "2026-12-23T03:19:12+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBiQ1UwZWNoMXMtSjRaLUJ0eW11cTltWHJWUmphNDkyQWx0d2thc2pSdFlCd01MNFdkRXZFUXpueDYtTlhMa2ZLZDZhNkc0SmR00gFWQVVfeXFMTkFTZUo0em5RLWN6MUNBS05HRlRiQV95c09uNnlUYVc4ck9ITzBST2h2Q2ZDdXJIMVBXMkhRb285bnJObWstcTFHVXJZdTZzdjluZlNtN3c?oc=5\" target=\""
-    },
-    {
-      "title": "Trump says 'no immediate plan' for new military action against Iran",
-      "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-      "source": "CNBC",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-23T03:11:07+00:00",
-      "summary": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran."
+      "published": "2026-12-23T03:06:53+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMipgJBVV95cUxOTjAzcjUtWElLZHZFdHE5Sm9GbmRHUERNUUZIdXZHcXVJazhTUXNxVV9IeTlOTDhFOUlmQWdHR2RkT0JWRjg3ZkVUS0NWdDRwTHdYdzdRd0twbXlHSVZSUlhhMTRtSnVpYjdPeFZudlpVM1NMeG9JamgycGs1YndTMEs0ZFczN0JsdGw5U0JNR0hFZXBCVWdpTnhYN21zVmR6YTZBZ2Q3c0R4ZHlaektiR095dm"
     },
     {
       "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
@@ -989,31 +1205,13 @@
       "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday."
     },
     {
-      "title": "台股、輝達命運神同步！謝金河曝「1大咖」將退休...或成市場訊號 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNbnZiVThWRHlqV2dyWlllUjhzOTRQTlRTcXVJb2QwS2lWUkkyMG9ZaDdEV2xKOElUZnVGeG56S2RjQWd4RkVwc0ZCWG8xWDFxUjRDd2xCM2ViZWJLelgxaUdFRkdSVlE1eW5fRU0wT05meXZ4UWgwSk04VWlpRUVvUHRZM1FOVWFHX21WWm1QWnVTXzNpVFBPOGNwd2xoVHVPQ3VoTEozcU9JUFFZX20xNGhYbDJtMjVheHVRZThXWkJ0SVBibGVoaUgzdmJyMy1pNFpZSzNPbk5rOGlacjRQOEFLd1NvZmdUeWJIR0hoOEZLa002M0ZlU24yNjduQ25Sa1J2eUlFT1ozQTh6OHZObTE5aTFmS1JEOGpWU0FMNVRUNldnTGstUXB6dXJoMnlDMWRHQVlhb1NiQQ?oc=5",
+      "title": "去年搶馬年現賺破千！央行羊年套幣2450元轉手價冷 藏家：頂多加價200元 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxQYjdXVjFkblRwQXZ5VEpQdWtCOVByalFQYmZNWXRvLUt6U1ZPeE5HNWp5c1VzRkUwZXExbHFEcXZDRy1WSWVVcnI2a21IVGpPTm9qTEJCQlZwZTl6OGNmaXZrWGlIYkV1NC03QXY3U0g2VnFsVUJIOGRCb1BmNUF0V1dvWWptSDZqcDM5UnA3cG15ZFQ5R2pHbmZzc3hSVXRsTW5lOHNNU2JUMDd4Rnp6UFRhN0w1emM4UnIzdFBjajJKLXVvYmhyaF9NV21BcHV2VURRTFlXdzRSaGlEcUc0Y2FUQ1B4UFFMTGE1Rm8wUVQyc2RlTWRCdlQybUdlVUFjaVdCajRjZmF0RjYyT3ZYUG5YWWdVczdBRTdyYXBVbjNWWnlTeV9FLWtfVk5oQWphTzBaeV81T2dDTVF4WUVhcW1xbG1VMk41MXZ3TUF5eUt3NTlqM29FMDNxLTJqaXE3eXZZaS14NFl6S2c1TWJlVkc3LTlndVpmU185c2NnMWgxZENNdzhBM0taQ21laUdPMzZSTXdJaGxxUk1BUlVSRDNGRDJnV21Fdk9oemR4UmQzbUExVi0tZjdkVDdHU2V5a1E?oc=5",
       "source": "Google 新聞・財經",
       "category": "財經",
       "lang": "zh",
-      "published": "2026-12-23T02:29:47+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiugJBVV95cUxNbnZiVThWRHlqV2dyWlllUjhzOTRQTlRTcXVJb2QwS2lWUkkyMG9ZaDdEV2xKOElUZnVGeG56S2RjQWd4RkVwc0ZCWG8xWDFxUjRDd2xCM2ViZWJLelgxaUdFRkdSVlE1eW5fRU0wT05meXZ4UWgwSk04VWlpRUVvUHRZM1FOVWFHX21WWm1QWnVTXzNpVFBPOGNwd2xoVHVPQ3VoTEozcU9JUFFZX20xNGhYbD"
-    },
-    {
-      "title": "AI供應鏈變天？美銀砍台燿、景碩、南電目標價但仍喊買揭2027年ABF、CCL三大警訊- 證券 - 工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95SHFHZmYtSUZDSl9NNTU0M0FPX1VVWEJ2SjQ2UTY5Q3hQa1p6ODNNeS1GRXp4ZlZaRE9yZzY1YWx5ZjllQ1AzRzYtak1KV2FXdHB3bFlONFFVQzdkWjhF?oc=5",
-      "source": "Google 新聞・財經",
-      "category": "財經",
-      "lang": "zh",
-      "published": "2026-12-23T02:22:00+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE95SHFHZmYtSUZDSl9NNTU0M0FPX1VVWEJ2SjQ2UTY5Q3hQa1p6ODNNeS1GRXp4ZlZaRE9yZzY1YWx5ZjllQ1AzRzYtak1KV2FXdHB3bFlONFFVQzdkWjhF?oc=5\" target=\"_blank\">AI供應鏈變天？美銀砍台燿、景碩、南電目標價但仍喊買揭2027年ABF、CCL三大警訊- 證券</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">工商時報</"
-    },
-    {
-      "title": "拿美國晶片打美軍！紐時揭伊朗無人機裝輝達晶片| 中東戰火連綿| 全球 - udn",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwQ0JBdDZnYlFjQ04wZ0lHWTJaWkpzejFxbjRFUDBiU1AxcmNZT0N3bEtkcXdYaGtOOEdYeHJzbmx2d1dBV2J5bFEzbVBKNU1CaFBF?oc=5",
-      "source": "Google 新聞・國際",
-      "category": "國際",
-      "lang": "zh",
-      "published": "2026-12-23T01:53:21+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwQ0JBdDZnYlFjQ04wZ0lHWTJaWkpzejFxbjRFUDBiU1AxcmNZT0N3bEtkcXdYaGtOOEdYeHJzbmx2d1dBV2J5bFEzbVBKNU1CaFBF?oc=5\" target=\"_blank\">拿美國晶片打美軍！紐時揭伊朗無人機裝輝達晶片| 中東戰火連綿| 全球</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">udn</font></li><li><a href=\"https:/"
+      "published": "2026-12-23T02:38:13+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiwgNBVV95cUxQYjdXVjFkblRwQXZ5VEpQdWtCOVByalFQYmZNWXRvLUt6U1ZPeE5HNWp5c1VzRkUwZXExbHFEcXZDRy1WSWVVcnI2a21IVGpPTm9qTEJCQlZwZTl6OGNmaXZrWGlIYkV1NC03QXY3U0g2VnFsVUJIOGRCb1BmNUF0V1dvWWptSDZqcDM5UnA3cG15ZFQ5R2pHbmZzc3hSVXRsTW5lOHNNU2JUMDd4Rnp6UFRhN0"
     },
     {
       "title": "人類太空史上首次！馬斯克星艦實現雙回收 同雙「筷子」先接重型助推器再接飛船 - 鉅亨網",
@@ -1043,24 +1241,6 @@
       "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days."
     },
     {
-      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T00:36:26+00:00",
-      "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy"
-    },
-    {
-      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-      "link": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-23T00:24:28+00:00",
-      "summary": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison."
-    },
-    {
       "title": "Somalia's national airline is back, but for how long can it stay airborne?",
       "link": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
@@ -1086,24 +1266,6 @@
       "lang": "zh",
       "published": "2026-12-23T00:21:34+00:00",
       "summary": "一名男子因不滿前座乘客將椅背向後調低而揮拳打人，導致原定飛往印度的酷航客機折返新加坡。他其後還襲擊了另一名乘客及一名警員。"
-    },
-    {
-      "title": "AI竟會說謊還懂滅證！Anthropic內部調查揭真相 監督AI也淪陷 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00ZUJrS1RXUTdvQUtkRzN4dkpBOHFkcGNvclBHdWJGeEpfdDc2S2tPTW1BbFp3bzdwb1dFLUQxT0VJVlpmckNENjhyM05Gc2I1ZW03dWotZVJHN0dXSFdZ0gFkQVVfeXFMTkpXRjdWUkREN3o0VU0tc2QzWjJ4dmdJTXQ0RnZibDd4bmt6S3NWeDhSaTVPajlIbWlkVWlkTWFPdDFUblBJWFRhMXdPWmNWemV3cDc5SmFoTlhubmNneC1vLUtSTg?oc=5",
-      "source": "Google 新聞・財經",
-      "category": "財經",
-      "lang": "zh",
-      "published": "2026-12-23T00:20:06+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE00ZUJrS1RXUTdvQUtkRzN4dkpBOHFkcGNvclBHdWJGeEpfdDc2S2tPTW1BbFp3bzdwb1dFLUQxT0VJVlpmckNENjhyM05Gc2I1ZW03dWotZVJHN0dXSFdZ0gFkQVVfeXFMTkpXRjdWUkREN3o0VU0tc2QzWjJ4dmdJTXQ0RnZibDd4bmt6S3NWeDhSaTVPajlIbWlkVWlkTWFPdDFUblBJWFRhMXdPWmNWemV3cD"
-    },
-    {
-      "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-      "link": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
-      "source": "CNBC",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-23T00:08:53+00:00",
-      "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking."
     },
     {
       "title": "Why TV prices are beating inflation",
@@ -1151,87 +1313,6 @@
       "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDTm1YLXlhRm9lUm1iRjg3Z2Z2c0wzbUJpNWV3bHNEYlgwWUhPQy1RV2o2LVF1VW5HUk1vM2c1Z01HbndfMmNHeHV4ZXdvSXgyREt6T29ndkN1RTNZT1Uzb1RwRlViUdIBa0FVX3lxTE9mMXpVREFEQ3JkRzlQeG9MblhxUUxLQWNlb3d5MGhweVlyMTlGZEZ6cWE2SkdrcGNEUlFjUGJSeF9pbWxUNXVOVjJpTj"
     },
     {
-      "title": "〈能源盤後〉沙國能源設施傳遇襲、荷姆茲海峽油輪起火！國際油價漲逾3%創近三周新高 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oOE9lbTczRDgwdm1ubE9XbXhhamE2Z0xZRFM5SXhNOGxlUlVud0JyaE1tSTRxMGs3cWpLR2NCMVNvNEtzQzVkbWFkcTBONW8?oc=5",
-      "source": "Google 新聞・財經",
-      "category": "財經",
-      "lang": "zh",
-      "published": "2026-12-22T22:36:04+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1oOE9lbTczRDgwdm1ubE9XbXhhamE2Z0xZRFM5SXhNOGxlUlVud0JyaE1tSTRxMGs3cWpLR2NCMVNvNEtzQzVkbWFkcTBONW8?oc=5\" target=\"_blank\">〈能源盤後〉沙國能源設施傳遇襲、荷姆茲海峽油輪起火！國際油價漲逾3%創近三周新高</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">鉅亨網</font></li><li><a href=\"https:"
-    },
-    {
-      "title": "輝達信用評等遭降至「AA-」 標普點名2大風險成隱患- 國際 - 工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnUzZsMzkyS2lrTldzd0JreUZnOUcxZ0c5eFZzYzY1aEI4MWdKdTl0UjJJQ0VKUjRIN2ZOc09uNUpoUkpjTDVzSmJlOUJ1S0VSMFZ6UWI1TnhjZkhmcGVV?oc=5",
-      "source": "Google 新聞・財經",
-      "category": "財經",
-      "lang": "zh",
-      "published": "2026-12-22T22:18:00+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnUzZsMzkyS2lrTldzd0JreUZnOUcxZ0c5eFZzYzY1aEI4MWdKdTl0UjJJQ0VKUjRIN2ZOc09uNUpoUkpjTDVzSmJlOUJ1S0VSMFZ6UWI1TnhjZkhmcGVV?oc=5\" target=\"_blank\">輝達信用評等遭降至「AA-」 標普點名2大風險成隱患- 國際</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">工商時報</font></li><li><a "
-    },
-    {
-      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-      "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-22T22:17:03+00:00",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump."
-    },
-    {
-      "title": "台股一週漲1623點！市值追回5兆 它卻逆勢重挫近9％好慘 - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxONVRySVhIS2hVeVNWTHlKeVc0MWs4YkxiSjAwS2J3czgxM09lVl8waVBjTVFzb3ozWmJfQUtEcmRYRHRoVU9MX3ZPSlZ0cUxrTXhVX0ZneUVJWnJXaFJ0NGQ1UERvaEppV1ZoUk5BQzRQb25ndUxqSU9wUlNsVWtUVkVIcWZjRWs1aE1aQWt3LUdxejhGWW5vd3V3V2pXcjRvbWV4Y29LaEQ3bzZGY3pKbHJlYWpsd1ZaR1FVdzlGaXVDZS1nQjJmd3dvelIxX3lXOE03UjVyTG1VV0QxSDdZYnh6c0VJMmlob2d3UE85QWJWdUd3cHlPMHZPNlRpOHNjOWtFZWlyRWFhZHFHaW15aUpaSU1iWW1TRmswRWNlNmJTNUo3ckx6RTNDaS04TmhXQUVTR0txMm00SXk5MFljck1YYWg?oc=5",
-      "source": "Google 新聞・財經",
-      "category": "財經",
-      "lang": "zh",
-      "published": "2026-12-22T20:25:00+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMixAJBVV95cUxONVRySVhIS2hVeVNWTHlKeVc0MWs4YkxiSjAwS2J3czgxM09lVl8waVBjTVFzb3ozWmJfQUtEcmRYRHRoVU9MX3ZPSlZ0cUxrTXhVX0ZneUVJWnJXaFJ0NGQ1UERvaEppV1ZoUk5BQzRQb25ndUxqSU9wUlNsVWtUVkVIcWZjRWs1aE1aQWt3LUdxejhGWW5vd3V3V2pXcjRvbWV4Y29LaEQ3bzZGY3pKbHJlYW"
-    },
-    {
-      "title": "SpaceX makes historic double catch of Starship rocket",
-      "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-22T20:13:34+00:00",
-      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
-    },
-    {
-      "title": "What we know about Ukraine's new ballistic missile",
-      "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-22T20:04:03+00:00",
-      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
-    },
-    {
-      "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
-      "link": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
-      "source": "CNBC",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-22T18:18:48+00:00",
-      "summary": "The Trump administration restricted access to four refundable tax credits, including the child tax credit and earned income tax credit."
-    },
-    {
-      "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
-      "link": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
-      "source": "CNBC",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-22T17:03:30+00:00",
-      "summary": "Nike did not give a reason for ending Kevin Durant's deal. Durant attributed the decision to his investment in the Futures Basketball League, a Nike competitor."
-    },
-    {
-      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-      "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-22T16:41:08+00:00",
-      "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final."
-    },
-    {
       "title": "Festive 1p supermarket veg sale causes farmer fury",
       "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
@@ -1241,15 +1322,6 @@
       "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs."
     },
     {
-      "title": "As famine looms, the people of the world's youngest nation are losing hope",
-      "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
-      "source": "NPR World",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-22T14:43:21+00:00",
-      "summary": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life."
-    },
-    {
       "title": "China and EU criticise US move to restrict AI chip exports",
       "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
@@ -1257,114 +1329,6 @@
       "lang": "en",
       "published": "2026-12-22T14:38:28+00:00",
       "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws."
-    },
-    {
-      "title": "北韓發「進入備戰」警告！金正恩突爆「有新型武器」：絕不容忍 - 三立新聞",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1teGdWUnN0MXhUQTZoR1ZVcDdMVHVjNHZWdFJYbmF1OG04SjBiazFnZDM3Sjc2RE82RGYzZDhVV2ZYX2ZQR00xedIBTEFVX3lxTE1vUldBcFZQRl9ZVDNvVXhaVzZxLVNGeXViblNzeV9JdWFLbU96TDVfejVLX0FlUzJBUk0zbzZhNTdldUc1SVBPUGZ6c3E?oc=5",
-      "source": "Google 新聞・國際",
-      "category": "國際",
-      "lang": "zh",
-      "published": "2026-12-22T14:36:00+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE1teGdWUnN0MXhUQTZoR1ZVcDdMVHVjNHZWdFJYbmF1OG04SjBiazFnZDM3Sjc2RE82RGYzZDhVV2ZYX2ZQR00xedIBTEFVX3lxTE1vUldBcFZQRl9ZVDNvVXhaVzZxLVNGeXViblNzeV9JdWFLbU96TDVfejVLX0FlUzJBUk0zbzZhNTdldUc1SVBPUGZ6c3E?oc=5\" target=\"_blank\">北韓發「進入備戰」警告！金正恩突"
-    },
-    {
-      "title": "BBC數據分析：霍爾木茲海峽船舶襲擊密度再創新高",
-      "link": "https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad?at_medium=RSS&at_campaign=rss",
-      "source": "BBC 中文",
-      "category": "國際",
-      "lang": "zh",
-      "published": "2026-12-22T13:57:59+00:00",
-      "summary": "據報在12月14日至20日期間，有13艘船隻在霍爾木茲海峽及波斯灣北部遇襲，其中大部分是運油輪。"
-    },
-    {
-      "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
-      "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
-      "source": "NPR World",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-22T13:19:50+00:00",
-      "summary": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls."
-    },
-    {
-      "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-      "link": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
-      "source": "NPR World",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-22T13:13:23+00:00",
-      "summary": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.<br /><br />"
-    },
-    {
-      "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
-      "link": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
-      "source": "NPR World",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-22T13:10:33+00:00",
-      "summary": "Officials believe the hackers seek financial gain, not widespread disruption."
-    },
-    {
-      "title": "伊朗控美無人機攻擊釀4死 德黑蘭附近傳科學家喪命 - 東森新聞",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hMldrOEpiSTd2cUVDZjNOX3F2QVY5UlQ5dUdxaXRRNnZuMkt0MElmaVM5cnc0ZEZGUjljcXpmVkhmSF9ERWtTajFScjhtdGdLNjNv?oc=5",
-      "source": "Google 新聞・國際",
-      "category": "國際",
-      "lang": "zh",
-      "published": "2026-12-22T12:40:00+00:00",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hMldrOEpiSTd2cUVDZjNOX3F2QVY5UlQ5dUdxaXRRNnZuMkt0MElmaVM5cnc0ZEZGUjljcXpmVkhmSF9ERWtTajFScjhtdGdLNjNv?oc=5\" target=\"_blank\">伊朗控美無人機攻擊釀4死 德黑蘭附近傳科學家喪命</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">東森新聞</font></li><li><a href=\"https://news.goo"
-    },
-    {
-      "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
-      "link": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
-      "source": "NPR World",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-22T12:16:06+00:00",
-      "summary": "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families."
-    },
-    {
-      "title": "Roblox sued for 'empty promises' over child safety",
-      "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-22T11:56:42+00:00",
-      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety."
-    },
-    {
-      "title": "UK government borrows less than expected in November",
-      "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-22T10:32:49+00:00",
-      "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down."
-    },
-    {
-      "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-      "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-22T10:12:07+00:00",
-      "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”."
-    },
-    {
-      "title": "India bans foreigners from joining anti-government protests",
-      "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "國際",
-      "lang": "en",
-      "published": "2026-12-22T07:46:08+00:00",
-      "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest."
-    },
-    {
-      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
-      "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "財經",
-      "lang": "en",
-      "published": "2026-12-22T07:28:17+00:00",
-      "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action."
     }
   ]
 }
